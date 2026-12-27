@@ -1,7 +1,7 @@
-import { FontAwesome } from "@expo/vector-icons";
+import { FontAwesome } from '@expo/vector-icons';
 import { Image } from 'expo-image';
-import { useEffect } from 'react';
-import { ActivityIndicator, Dimensions, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
+import { type ReactNode, useEffect } from 'react';
+import { Dimensions, StyleSheet, Text, View } from 'react-native';
 import Animated, {
   FadeIn,
   FadeInDown,
@@ -9,41 +9,36 @@ import Animated, {
   useSharedValue,
   withRepeat,
   withSequence,
-  withTiming
+  withTiming,
 } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import useSocialAuth from '../../hooks/useSocialAuth';
+
+import { SocialButton } from '@/components/auth/SocialButton';
+import { AUTH_COLORS as COLORS, FONTS } from '@/constants/theme';
+import useSocialAuth, { type SocialStrategy } from '@/hooks/useSocialAuth';
 
 const { width } = Dimensions.get('window');
 
-// Premium Color Palette
-const COLORS = {
-  primary: '#0F766E',      
-  accent: '#10B981',       
-  accentLight: '#D1FAE5',  
-  bgSheet: '#F8FAFC',      
-  textDark: '#0F172A',     
-  textMuted: '#64748B',    
-  border: '#E2E8F0',       
-  white: '#FFFFFF',
-};
-
-// Modern Font Configuration
-// Swap 'System' / 'sans-serif' with custom fonts like 'Poppins-Bold' if loaded via expo-font
-const FONTS = {
-  black: Platform.OS === 'ios' ? 'System' : 'sans-serif-layout',
-  bold: Platform.OS === 'ios' ? 'System' : 'sans-serif-medium',
-  medium: Platform.OS === 'ios' ? 'System' : 'sans-serif',
-  regular: Platform.OS === 'ios' ? 'System' : 'sans-serif',
-};
+const PROVIDERS: { strategy: SocialStrategy; name: string; icon: ReactNode }[] = [
+  {
+    strategy: 'oauth_google',
+    name: 'Google',
+    icon: <Image source={require('@assets/images/google.png')} style={{ width: 20, height: 20 }} />,
+  },
+  {
+    strategy: 'oauth_github',
+    name: 'GitHub',
+    icon: <FontAwesome name="github" size={22} color={COLORS.textDark} />,
+  },
+  {
+    strategy: 'oauth_apple',
+    name: 'Apple',
+    icon: <FontAwesome name="apple" size={22} color={COLORS.textDark} />,
+  },
+];
 
 export default function SignInScreen() {
   const { handleSocialAuth, loadingStrategy } = useSocialAuth();
-  
-  const isGoogleClicked = loadingStrategy === "oauth_google";
-  const isGithubClicked = loadingStrategy === "oauth_github";
-  const isAppleClicked = loadingStrategy === "oauth_apple"; 
-  const isLoading = isAppleClicked || isGithubClicked || isGoogleClicked;
 
   const floatAnimOne = useSharedValue(0);
   const floatAnimTwo = useSharedValue(0);
@@ -65,7 +60,7 @@ export default function SignInScreen() {
       -1,
       true
     );
-  }, []);
+  }, [floatAnimOne, floatAnimTwo]);
 
   const animatedOrbOne = useAnimatedStyle(() => ({
     transform: [{ translateY: floatAnimOne.value }, { scale: 1.05 }],
@@ -76,7 +71,7 @@ export default function SignInScreen() {
   }));
 
   return (
-    <SafeAreaView style={styles.safeArea} edges={["top"]}>
+    <SafeAreaView style={styles.safeArea} edges={['top']}>
       {/* Background Ambient Elements */}
       <Animated.View
         entering={FadeIn.duration(1000)}
@@ -90,11 +85,9 @@ export default function SignInScreen() {
       {/* Top Graphic Branding Block */}
       <View style={styles.brandContainer}>
         <Animated.View entering={FadeInDown.duration(800).delay(100)} style={styles.brandContent}>
-
           <View>
-            <Image  source={require("../../../assets/images/logo6.png")} style = {styles.logoImage} />
+            <Image source={require('@assets/images/logo.png')} style={styles.logoImage} />
           </View>
-          
         </Animated.View>
       </View>
 
@@ -113,94 +106,25 @@ export default function SignInScreen() {
           Choose your platform to seamlessly jump back into your personalized nutritional experience.
         </Text>
 
-        {/* Buttons Stack */}
         <View style={styles.buttonStack}>
-          
-          {/* Google */}
-          <Animated.View entering={FadeInDown.duration(600).delay(350)}>
-            <Pressable
-              disabled={isLoading}
-              onPress={() => handleSocialAuth("oauth_google")}
-              style={({ pressed }) => [
-                styles.socialButton,
-                pressed && styles.socialButtonPressed,
-                isLoading && styles.socialButtonDisabled
-              ]}
-            >
-              <View style={styles.socialIconWrapper}>
-                <Image
-                  source={require("../../../assets/images/google.png")}
-                  style={styles.googleIconImage}
-                />
-              </View>
-              <Text style={styles.socialButtonText}>
-                {isGoogleClicked ? "Connecting account..." : "Continue with Google"}
-              </Text>
-              {isGoogleClicked ? (
-                <ActivityIndicator size="small" color={COLORS.accent} />
-              ) : (
-                <FontAwesome name="arrow-right" size={14} color={COLORS.textMuted} />
-              )}
-            </Pressable>
-          </Animated.View>
-
-          {/* GitHub */}
-          <Animated.View entering={FadeInDown.duration(600).delay(450)}>
-            <Pressable
-              disabled={isLoading}
-              onPress={() => handleSocialAuth("oauth_github")}
-              style={({ pressed }) => [
-                styles.socialButton,
-                pressed && styles.socialButtonPressed,
-                isLoading && styles.socialButtonDisabled
-              ]}
-            >
-              <View style={styles.socialIconWrapper}>
-                <FontAwesome name="github" size={22} color={COLORS.textDark} />
-              </View>
-              <Text style={styles.socialButtonText}>
-                {isGithubClicked ? "Connecting account..." : "Continue with GitHub"}
-              </Text>
-              {isGithubClicked ? (
-                <ActivityIndicator size="small" color={COLORS.accent} />
-              ) : (
-                <FontAwesome name="arrow-right" size={14} color={COLORS.textMuted} />
-              )}
-            </Pressable>
-          </Animated.View>
-
-          {/* Apple */}
-          <Animated.View entering={FadeInDown.duration(600).delay(550)}>
-            <Pressable
-              disabled={isLoading}
-              onPress={() => handleSocialAuth("oauth_apple")}
-              style={({ pressed }) => [
-                styles.socialButton,
-                pressed && styles.socialButtonPressed,
-                isLoading && styles.socialButtonDisabled
-              ]}
-            >
-              <View style={styles.socialIconWrapper}>
-                <FontAwesome name="apple" size={22} color={COLORS.textDark} />
-              </View>
-              <Text style={styles.socialButtonText}>
-                {isAppleClicked ? "Connecting account..." : "Continue with Apple"}
-              </Text>
-              {isAppleClicked ? (
-                <ActivityIndicator size="small" color={COLORS.accent} />
-              ) : (
-                <FontAwesome name="arrow-right" size={14} color={COLORS.textMuted} />
-              )}
-            </Pressable>
-          </Animated.View>
-
+          {PROVIDERS.map(({ strategy, name, icon }, index) => (
+            <SocialButton
+              key={strategy}
+              provider={name}
+              icon={icon}
+              isLoading={loadingStrategy === strategy}
+              isDisabled={loadingStrategy !== null}
+              delay={350 + index * 100}
+              onPress={() => handleSocialAuth(strategy)}
+            />
+          ))}
         </View>
 
         {/* Footer Legal Disclaimer */}
         <Text style={styles.footerText}>
           By continuing, you agree to our{' '}
-          <Text style={styles.linkText} onPress={() => {}}>Terms of Service</Text> and{' '}
-          <Text style={styles.linkText} onPress={() => {}}>Privacy Policy</Text>.
+          <Text style={styles.linkText}>Terms of Service</Text> and{' '}
+          <Text style={styles.linkText}>Privacy Policy</Text>.
         </Text>
       </Animated.View>
     </SafeAreaView>
@@ -238,38 +162,10 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     paddingHorizontal: 24,
     paddingBottom: 20,
-    bottom: 40
+    bottom: 40,
   },
   brandContent: {
     alignItems: 'center',
-  },
-  logoBadge: {
-    marginBottom: 16,
-    height: 120,
-    width: 120,
-    alignItems: 'center',
-    justifyContent: 'center',
-    borderRadius: 22,
-    backgroundColor: 'rgba(255, 255, 255, 0.16)',
-    borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.25)',
-  },
- title: {
-    fontFamily: Platform.OS === 'ios' ? 'Baskerville-BoldItalic' : 'serif',
-    color: COLORS.white,
-    fontSize: 50,
-    fontWeight: 'bold',
-    textAlign: 'center',
-    letterSpacing: -0.5,
-  },
-  subtitle: {
-    fontFamily: FONTS.medium,
-    color: 'rgba(255, 255, 255, 0.85)',
-    textAlign: 'center',
-    fontSize: 13,
-    fontWeight: '600',
-    bottom: 134,
-    letterSpacing: 0.2,
   },
   sheet: {
     backgroundColor: COLORS.bgSheet,
@@ -315,54 +211,12 @@ const styles = StyleSheet.create({
   buttonStack: {
     gap: 12,
   },
-  socialButton: {
-    height: 58,
-    flexDirection: 'row',
-    alignItems: 'center',
-    borderRadius: 18,
-    backgroundColor: COLORS.white,
-    borderWidth: 1,
-    borderColor: COLORS.border,
-    paddingHorizontal: 18,
-    shadowColor: '#0F172A',
-    shadowOpacity: 0.02,
-    shadowRadius: 6,
-    shadowOffset: { width: 0, height: 2 },
-    elevation: 1,
-  },
-  socialButtonPressed: {
-    transform: [{ scale: 0.98 }],
-    backgroundColor: '#F8FAFC',
-    borderColor: '#CBD5E1',
-  },
-  socialButtonDisabled: {
-    opacity: 0.6,
-  },
-  socialIconWrapper: {
-    height: 32,
-    width: 32,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  googleIconImage: {
-    width: 20,
-    height: 20,
-  },
-  logoImage :{
+  logoImage: {
     width: 300,
     height: 300,
     flex: 1,
-    left:4,
-    top: 20
-
-  },
-  socialButtonText: {
-    fontFamily: FONTS.bold,
-    marginLeft: 14,
-    flex: 1,
-    fontSize: 15,
-    fontWeight: '700',
-    color: COLORS.textDark,
+    left: 4,
+    top: 20,
   },
   footerText: {
     fontFamily: FONTS.regular,

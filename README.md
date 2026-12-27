@@ -1,50 +1,148 @@
-# Welcome to EatRight App
+# EatRight
 
-This is a mobile-based application that recommends meal for the user based on their demographic profiles.
+A mobile app that predicts how many calories you need each day and turns that into a 3-day meal plan, using machine learning and a catalog of 1,125 foods.
 
-## Get started
+**[Watch the demo video](https://drive.google.com/file/d/15REw8aW26HD81JsSTKEIp5awOft0sdvx/view?usp=drive_link)**
 
-1. Start the app
+## Screenshots
 
-   ```bash
-   npx expo start
-   ```
-2. Run the model backend (on backend) using python
-    ```python
-   -m uvicorn main:app --reload --host 0.0.0.0 --port 8000
-   ```
+| Onboarding | Plan meals | Track progress |
+|:---:|:---:|:---:|
+| <img src="https://github.com/user-attachments/assets/cf26ecb4-ed16-4623-b3a9-7bba47c04bf9" width="200" alt="Welcome slide"> | <img src="https://github.com/user-attachments/assets/5f6f478a-d81c-481c-9504-c8e948fb9d80" width="200" alt="Meal planning slide"> | <img src="https://github.com/user-attachments/assets/467f6f26-f0ef-4f7a-ae8e-cc2c878b0c26" width="200" alt="Progress slide"> |
+| **Body metrics** | **Lifestyle and diet** | **Weight goal** |
+| <img src="https://github.com/user-attachments/assets/9b04882c-9f58-44f8-bf8d-f3337f849ef9" width="200" alt="Body metrics form"> | <img src="https://github.com/user-attachments/assets/316b2cc8-775b-4c38-9eda-57579bf01395" width="200" alt="Lifestyle and diet form"> | <img src="https://github.com/user-attachments/assets/9487d0fb-3d92-46cb-8ac0-1a9df007355f" width="200" alt="Weight goal form"> |
+| **Meal plan** | **Meals by type** | **Day by day** |
+| <img src="https://github.com/user-attachments/assets/137efd97-74d0-43c1-85bf-134e8f17c0dd" width="200" alt="Meal plan result"> | <img src="https://github.com/user-attachments/assets/a9d7f11d-f228-4648-a92c-e969efdfd51d" width="200" alt="Meal plan result, continued"> | <img src="https://github.com/user-attachments/assets/d7a541ee-b264-4715-826e-e6414c5cdeed" width="200" alt="Meal plan result, continued"> |
 
-3. Run the Supabase backend
-   ```bash
-   node server.js
-   ```
+<details>
+<summary>Profile screen</summary>
 
-## ONBOARDING SCREENS
+<img src="https://github.com/user-attachments/assets/0d4b57b3-843e-4629-bc4b-2d9802bd3b2f" width="200" alt="Profile screen with BMI, calorie target and macronutrient chart">
 
-<img width="280" height="630" alt="on1" src="https://github.com/user-attachments/assets/cf26ecb4-ed16-4623-b3a9-7bba47c04bf9" />
-<img width="280" height="630" alt="on2" src="https://github.com/user-attachments/assets/5f6f478a-d81c-481c-9504-c8e948fb9d80" />
-<img width="280" height="630" alt="on3" src="https://github.com/user-attachments/assets/467f6f26-f0ef-4f7a-ae8e-cc2c878b0c26" />
+</details>
 
-## INPUT PAGE
+## Features
 
-<img width="280" height="630" alt="input1" src="https://github.com/user-attachments/assets/9b04882c-9f58-44f8-bf8d-f3337f849ef9" />
-<img width="280" height="630" alt="input2" src="https://github.com/user-attachments/assets/316b2cc8-775b-4c38-9eda-57579bf01395" />
-<img width="280" height="630" alt="input3" src="https://github.com/user-attachments/assets/9487d0fb-3d92-46cb-8ac0-1a9df007355f" />
+- **Calorie prediction** from age, gender, height, weight, activity level and diet, adjusted for your weight goal
+- **3-day meal plans** with breakfast, lunch, dinner and a snack for each day
+- **Diet and taste** options: vegetarian, vegan, and a preference for local food
+- **Health overview** with BMI, daily calorie target and a macronutrient chart
+- **Sign-in** with Google, GitHub or Apple
 
-## RESULT PAGE
-<img width="280" height="630" alt="result1" src="https://github.com/user-attachments/assets/137efd97-74d0-43c1-85bf-134e8f17c0dd" />
-<img width="280" height="630" alt="result2" src="https://github.com/user-attachments/assets/a9d7f11d-f228-4648-a92c-e969efdfd51d" />
-<img width="280" height="630" alt="result3" src="https://github.com/user-attachments/assets/d7a541ee-b264-4715-826e-e6414c5cdeed" />
+## Architecture
 
-## PROFILE PAGE
+```mermaid
+flowchart LR
+    App["Mobile app<br/>Expo, React Native"]
+    ML["ML API<br/>FastAPI, scikit-learn"]
+    Profile["Profile API<br/>Express"]
+    Clerk["Clerk<br/>authentication"]
+    DB[("Supabase<br/>PostgreSQL")]
 
-<img width="280" height="630" alt="in1" src="https://github.com/user-attachments/assets/0d4b57b3-843e-4629-bc4b-2d9802bd3b2f" />
+    App -->|sign in| Clerk
+    App -->|"profile + session token"| Profile
+    App -->|"body metrics"| ML
+    Profile -->|verify token| Clerk
+    Profile --> DB
+```
 
-Video Demonstration
-https://drive.google.com/file/d/15REw8aW26HD81JsSTKEIp5awOft0sdvx/view?usp=drive_link
+| Part | Technology |
+|---|---|
+| Mobile app | Expo SDK 58, React Native, TypeScript, Expo Router, Reanimated |
+| ML API | Python, FastAPI, scikit-learn, pandas |
+| Profile API | Node.js, Express 5, Supabase |
+| Authentication | Clerk |
 
+## How a meal plan is made
 
+1. A **random forest** predicts daily calories from the user's profile, BMI and BMR.
+2. The weight goal adds or removes 500 kcal, and the result is kept between 800 and 6,000 kcal.
+3. The total is split: breakfast 22.7%, lunch 40.9%, dinner 27.3%, snack 9.1%.
+4. For each meal, the API finds foods within 15% of that target that fit the diet, then picks one at random. Closer matches are more likely, so plans vary but stay on target.
 
+A separate endpoint, `/recommend-meals`, uses **k-nearest neighbours** to find foods similar to a given one. The app does not use it yet.
 
+## Run it locally
 
+You need Node.js 22.13 or newer, Python 3.13, and free [Clerk](https://clerk.com) and [Supabase](https://supabase.com) accounts. In Clerk, turn on the Google, GitHub and Apple sign-in options you want to use.
 
+Clone the repository, then use a separate terminal for each part.
+
+### 1. ML API
+
+```bash
+cd services/ml-api
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+uvicorn app.main:app --host 0.0.0.0 --port 8000
+```
+
+Interactive API docs are then at <http://localhost:8000/docs>.
+
+### 2. Profile API
+
+Run [`supabase/schema.sql`](services/profile-api/supabase/schema.sql) in the Supabase SQL editor. Then:
+
+```bash
+cd services/profile-api
+npm install
+cp .env.example .env             # then fill in the values
+npm start
+```
+
+### 3. Mobile app
+
+```bash
+npm install
+cp .env.example .env             # then fill in the values
+npx expo start
+```
+
+`.env.example` explains which API address to use for a simulator, an emulator or a physical phone.
+
+## API
+
+| Method | Path | Purpose |
+|---|---|---|
+| `POST` | `:8000/predict-calories` | Daily calories, BMI and BMR |
+| `POST` | `:8000/predict_and_recommend` | Calorie target and a one-day meal plan |
+| `POST` | `:8000/recommend-meals` | Foods similar to a food or a set of macros |
+| `GET` | `:5000/api/user-profile/me` | The signed-in user's profile |
+| `PUT` | `:5000/api/user-profile/me` | Create or update that profile |
+
+The profile endpoints need a Clerk session token. The user is always taken from that token, so nobody can read or change another person's profile.
+
+## Tests
+
+```bash
+npm run lint && npm run typecheck              # mobile app
+cd services/profile-api && npm test            # profile API
+cd services/ml-api && pip install -r requirements-dev.txt && pytest
+```
+
+GitHub Actions runs all of these on every pull request.
+
+## Project structure
+
+```text
+assets/                 Images and Lottie animations
+src/
+  app/                  Screens (Expo Router)
+  components/           UI, grouped by screen
+  contexts/             Shared profile and meal plan state
+  services/             API clients
+  constants/ hooks/ types/ utils/
+services/
+  ml-api/               FastAPI service, trained models and food data
+  profile-api/          Express service and database schema
+```
+
+## Known limitations
+
+- The model training code and evaluation results are not in this repository, so no accuracy is claimed.
+- The similar-foods model knows only the first 650 foods in the catalog. Meal plans use all 1,125.
+- The ML API has no authentication or rate limiting. Add both before hosting it publicly.
+- The Terms of Service and Privacy Policy on the sign-in screen are placeholders.
+
+> EatRight is a portfolio project, not medical advice. Talk to a professional before changing your diet.

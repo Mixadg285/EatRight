@@ -1,0 +1,8 @@
+fastapi==0.136.1
+joblib==1.5.1
+numpy==2.2.6
+pandas==2.3.0
+pydantic==2.13.4
+# The saved models were trained with this exact version.
+scikit-learn==1.6.1
+uvicorn==0.47.0

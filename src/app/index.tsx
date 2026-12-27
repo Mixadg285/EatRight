@@ -1,38 +1,39 @@
-import { useAuth } from '@clerk/expo'; // 1. Import Clerk auth
-import { router } from 'expo-router'; // 2. Import Expo router
+import { useAuth } from '@clerk/expo';
+import { router } from 'expo-router';
 import React, { useEffect } from 'react';
-import { FlatList, StyleSheet, View, ViewToken } from 'react-native';
+import { FlatList, StyleSheet, View, ListViewToken } from 'react-native';
 import Animated, {
   useAnimatedRef,
   useAnimatedScrollHandler,
   useSharedValue,
 } from 'react-native-reanimated';
-import CustomButton from '../components/CustomButton';
-import Pagination from '../components/Pagination';
-import RenderItem from '../components/RenderItem';
-import data, { OnboardingData } from '../data/data';
+
+import OnboardingButton from '@/components/onboarding/OnboardingButton';
+import OnboardingSlide from '@/components/onboarding/OnboardingSlide';
+import Pagination from '@/components/onboarding/Pagination';
+import { ONBOARDING_SLIDES, type OnboardingSlideData } from '@/constants/onboarding';
 
 const OnboardingScreen = () => {
-  
   const { isSignedIn, isLoaded } = useAuth();
-  const flatListRef = useAnimatedRef<FlatList<OnboardingData>>();
+  const flatListRef = useAnimatedRef<FlatList<OnboardingSlideData>>();
   const x = useSharedValue(0);
   const flatListIndex = useSharedValue(0);
 
   useEffect(() => {
-      if (isLoaded && isSignedIn) {
-        // Use replace so they can't hit the back button and return to onboarding
-        router.replace('/(tabs)/home'); 
-      }
-    }, [isLoaded, isSignedIn]);
+    if (isLoaded && isSignedIn) {
+      // Replace, so the back button does not return to onboarding.
+      router.replace('/(tabs)/home');
+    }
+  }, [isLoaded, isSignedIn]);
 
   const onViewableItemsChanged = ({
     viewableItems,
   }: {
-    viewableItems: ViewToken[];
+    viewableItems: ListViewToken[];
   }) => {
-    if (viewableItems.length > 0 && viewableItems[0].index !== null) {
-      flatListIndex.value = viewableItems[0].index;
+    const index = viewableItems[0]?.index;
+    if (index != null) {
+      flatListIndex.value = index;
     }
   };
 
@@ -43,7 +44,7 @@ const OnboardingScreen = () => {
   });
 
   if (!isLoaded || isSignedIn) {
-    return null; 
+    return null;
   }
 
   return (
@@ -51,9 +52,9 @@ const OnboardingScreen = () => {
       <Animated.FlatList
         ref={flatListRef}
         onScroll={onScroll}
-        data={data}
+        data={ONBOARDING_SLIDES}
         renderItem={({item, index}) => {
-          return <RenderItem item={item} index={index} x={x} />;
+          return <OnboardingSlide item={item} index={index} x={x} />;
         }}
         keyExtractor={item => item.id.toString()}
         scrollEventThrottle={16}
@@ -68,11 +69,11 @@ const OnboardingScreen = () => {
         }}
       />
       <View style={styles.bottomContainer}>
-        <Pagination data={data} x={x} />
-        <CustomButton
+        <Pagination data={ONBOARDING_SLIDES} x={x} />
+        <OnboardingButton
           flatlistRef={flatListRef}
           flatlistIndex={flatListIndex}
-          dataLength={data.length}
+          dataLength={ONBOARDING_SLIDES.length}
           x={x}
         />
       </View>
