@@ -3,7 +3,7 @@ import { StyleSheet, Text, View } from 'react-native';
 
 import { COLORS, FONTS } from '@/constants/theme';
 import type { UserProfile } from '@/types/profile';
-import { formatSentence } from '@/utils/format';
+import { formatLabel, formatSentence } from '@/utils/format';
 
 import { SectionCard } from './SectionCard';
 
@@ -12,6 +12,8 @@ export const PreferencesCard = ({ profile }: { profile: UserProfile | null }) =>
     { label: 'Activity Level', value: formatSentence(profile?.activity_level) },
     { label: 'Dietary Preference', value: formatSentence(profile?.dietary_preference) },
     { label: 'Prefer Local Food', value: profile?.prefer_local_food ? 'Yes' : 'No' },
+    { label: 'Allergies', value: profile?.allergies.map(formatLabel).join(', ') || 'None' },
+    { label: 'No Pork or Alcohol', value: profile?.halal_only ? 'Yes' : 'No' },
   ];
 
   return (
@@ -34,6 +36,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
+    gap: 16,
     paddingVertical: 8,
   },
   label: {
@@ -42,6 +45,8 @@ const styles = StyleSheet.create({
     color: COLORS.textMuted,
   },
   value: {
+    flexShrink: 1,
+    textAlign: 'right',
     fontFamily: FONTS.bold,
     fontSize: 14,
     color: COLORS.textMain,

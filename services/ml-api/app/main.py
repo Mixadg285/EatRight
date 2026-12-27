@@ -64,7 +64,11 @@ def predict_and_recommend(user: UserProfile) -> MealPlanResponse:
     return MealPlanResponse(
         predicted_calories=calories,
         meal_plan=recommender.build_meal_plan(
-            calories, user.dietary_preference, user.prefer_local_food
+            calories,
+            user.dietary_preference,
+            user.prefer_local_food,
+            user.allergies,
+            user.halal_only,
         ),
     )
 

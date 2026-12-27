@@ -12,6 +12,20 @@ const CHOICE_FIELDS = {
   weight_goal: ['weight_gain', 'weight_loss', 'maintain'],
 };
 
+const BOOLEAN_FIELDS = ['prefer_local_food', 'halal_only'];
+
+const ALLERGENS = [
+  'peanuts',
+  'tree_nuts',
+  'milk',
+  'eggs',
+  'fish',
+  'shellfish',
+  'soy',
+  'gluten',
+  'sesame',
+];
+
 /** Returns the known profile fields, or a list of what is wrong with them. */
 function validateProfile(body) {
   const input = body ?? {};
@@ -34,10 +48,20 @@ function validateProfile(body) {
     profile[field] = input[field];
   }
 
-  if (typeof input.prefer_local_food !== 'boolean') {
-    errors.push('prefer_local_food must be true or false');
+  for (const field of BOOLEAN_FIELDS) {
+    if (typeof input[field] !== 'boolean') {
+      errors.push(`${field} must be true or false`);
+    }
+    profile[field] = input[field];
   }
-  profile.prefer_local_food = input.prefer_local_food;
+
+  // Required, so that a client that forgets it cannot silently erase allergies.
+  const { allergies } = input;
+  if (Array.isArray(allergies) && allergies.every((item) => ALLERGENS.includes(item))) {
+    profile.allergies = [...new Set(allergies)];
+  } else {
+    errors.push(`allergies must be a list containing only: ${ALLERGENS.join(', ')}`);
+  }
 
   return { profile, errors };
 }

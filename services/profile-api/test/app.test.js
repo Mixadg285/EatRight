@@ -12,6 +12,8 @@ const VALID_PROFILE = {
   dietary_preference: 'Normal',
   weight_goal: 'maintain',
   prefer_local_food: false,
+  allergies: ['peanuts', 'shellfish'],
+  halal_only: true,
 };
 
 const rows = new Map();
@@ -105,6 +107,10 @@ for (const [name, change] of [
   ['an unknown diet', { dietary_preference: 'keto' }],
   ['a missing goal', { weight_goal: undefined }],
   ['a non-boolean food preference', { prefer_local_food: 'yes' }],
+  ['a non-boolean halal choice', { halal_only: undefined }],
+  ['an unknown allergy', { allergies: ['peanuts', 'dust'] }],
+  ['missing allergies', { allergies: undefined }],
+  ['allergies that are not a list', { allergies: 'peanuts' }],
 ]) {
   test(`rejects ${name}`, async () => {
     const response = await put('alice', { ...VALID_PROFILE, ...change });
@@ -113,6 +119,13 @@ for (const [name, change] of [
     assert.equal(rows.size, 0);
   });
 }
+
+test('allergies can be empty, and duplicates are dropped', async () => {
+  await put('alice', { ...VALID_PROFILE, allergies: [] });
+  assert.deepEqual(rows.get('alice').allergies, []);
+  await put('alice', { ...VALID_PROFILE, allergies: ['milk', 'milk'] });
+  assert.deepEqual(rows.get('alice').allergies, ['milk']);
+});
 
 test('rejects malformed JSON', async () => {
   assert.equal((await put('alice', '{')).status, 400);

@@ -1,10 +1,11 @@
 import pytest
 from fastapi.testclient import TestClient
 
+from app.catalog import parse_allergens
 from app.main import app, recommender
 from app.nutrition import adjust_for_goal, bmi_category, compute_bmi, compute_bmr
 from app.recommender import Recommender
-from app.schemas import DietaryPreference, Gender, MealType, WeightGoal
+from app.schemas import Allergen, DietaryPreference, Gender, MealType, WeightGoal
 
 client = TestClient(app)
 
@@ -109,6 +110,70 @@ def test_corrected_diet_labels(name, vegan, vegetarian):
     assert (food["is_vegan"], food["is_vegetarian"]) == (vegan, vegetarian)
 
 
+@pytest.mark.parametrize("allergen", list(Allergen))
+def test_allergens_never_appear_in_a_plan(allergen):
+    foods = recommender.foods
+    safe = set(foods[foods["allergens"].map(lambda found: allergen not in found)]["Food_name"])
+    for _ in range(10):
+        plan = client.post(
+            "/predict_and_recommend", json={**PROFILE, "allergies": [allergen.value]}
+        ).json()["meal_plan"]
+        names = {food["Food_name"] for items in plan.values() for food in items}
+        assert names and names <= safe
+
+
+def test_halal_plans_have_no_pork_or_alcohol():
+    foods = recommender.foods
+    excluded = set(foods[foods["pork_or_alcohol"]]["Food_name"])
+    for _ in range(30):
+        plan = client.post(
+            "/predict_and_recommend", json={**PROFILE, "halal_only": True}
+        ).json()["meal_plan"]
+        names = {food["Food_name"] for items in plan.values() for food in items}
+        assert names and not names & excluded
+
+
+def test_a_meal_stays_empty_when_every_food_has_an_allergen():
+    risky = recommender.foods.assign(allergens=[{Allergen.milk}] * len(recommender.foods))
+    picker = Recommender(risky, scaler=None, knn=None)
+    assert picker.pick_food(400, MealType.lunch, DietaryPreference.normal)
+    assert not picker.pick_food(
+        400, MealType.lunch, DietaryPreference.normal, allergies={Allergen.milk}
+    )
+
+
+@pytest.mark.parametrize(
+    "name, expected",
+    [
+        ("Banana with peanut butter", {"peanuts"}),
+        ("Greek yogurt with fruit", {"milk"}),
+        ("Grilled salmon with roasted vegetables", {"fish"}),
+        ("Nasi Lemak", {"peanuts", "eggs", "fish", "shellfish"}),
+        ("Chicken breast with brown rice", set()),
+    ],
+)
+def test_allergen_tags(name, expected):
+    assert recommender.find_food(name)["allergens"] == expected
+
+
+@pytest.mark.parametrize(
+    "name, tagged",
+    [
+        ("Eggs with whole-wheat toast and bacon", True),
+        ("Shrimp Scampi", True),
+        ("Nasi Ayam", False),
+    ],
+)
+def test_pork_and_alcohol_tags(name, tagged):
+    assert recommender.find_food(name)["pork_or_alcohol"] == tagged
+
+
+def test_a_misspelled_allergen_in_the_catalog_is_an_error():
+    assert parse_allergens("milk; eggs") == {Allergen.milk, Allergen.eggs}
+    with pytest.raises(ValueError):
+        parse_allergens("peanut")
+
+
 def test_local_food_is_preferred():
     for _ in range(50):
         [food] = recommender.pick_food(
@@ -156,6 +221,7 @@ def test_unknown_food_returns_404():
         ("/predict-calories", {**PROFILE, "age": 0}),
         ("/predict-calories", {**PROFILE, "gender": "unknown"}),
         ("/predict_and_recommend", {**PROFILE, "weight_goal": "bulk"}),
+        ("/predict_and_recommend", {**PROFILE, "allergies": ["peanut"]}),
         ("/recommend-meals", {"calories": 300}),
     ],
 )

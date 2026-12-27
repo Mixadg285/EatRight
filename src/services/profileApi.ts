@@ -25,6 +25,8 @@ const toUserProfile = (row: UserProfile): UserProfile => ({
   dietary_preference: row.dietary_preference,
   weight_goal: row.weight_goal,
   prefer_local_food: Boolean(row.prefer_local_food),
+  allergies: row.allergies ?? [],
+  halal_only: Boolean(row.halal_only),
 });
 
 /** Returns null for a user who has not completed onboarding. */

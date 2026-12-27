@@ -13,9 +13,10 @@ type PillProps = {
   label: string;
   isSelected: boolean;
   onPress: () => void;
+  role?: 'radio' | 'checkbox';
 };
 
-const Pill = ({ label, isSelected, onPress }: PillProps) => {
+const Pill = ({ label, isSelected, onPress, role = 'radio' }: PillProps) => {
   const progress = useSharedValue(isSelected ? 1 : 0);
 
   useEffect(() => {
@@ -40,7 +41,7 @@ const Pill = ({ label, isSelected, onPress }: PillProps) => {
       <Pressable
         onPress={onPress}
         style={styles.pressable}
-        accessibilityRole="radio"
+        accessibilityRole={role}
         accessibilityState={{ checked: isSelected }}
       >
         <Animated.Text style={[styles.text, textStyle]}>{label}</Animated.Text>
@@ -71,6 +72,42 @@ export function PillGroup<T extends string | boolean>({
           label={getLabel(option)}
           isSelected={option === selected}
           onPress={() => onSelect(option)}
+        />
+      ))}
+    </View>
+  );
+}
+
+type MultiPillGroupProps<T> = {
+  options: readonly T[];
+  selected: readonly T[];
+  onChange: (selected: T[]) => void;
+  getLabel: (option: T) => string;
+};
+
+/** Pills where any number of options can be selected. */
+export function MultiPillGroup<T extends string>({
+  options,
+  selected,
+  onChange,
+  getLabel,
+}: MultiPillGroupProps<T>) {
+  const toggle = (option: T) =>
+    onChange(
+      selected.includes(option)
+        ? selected.filter((item) => item !== option)
+        : [...selected, option],
+    );
+
+  return (
+    <View style={styles.group}>
+      {options.map((option) => (
+        <Pill
+          key={option}
+          role="checkbox"
+          label={getLabel(option)}
+          isSelected={selected.includes(option)}
+          onPress={() => toggle(option)}
         />
       ))}
     </View>

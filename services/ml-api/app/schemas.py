@@ -26,6 +26,18 @@ class DietaryPreference(str, Enum):
     pescatarian = "pescatarian"
 
 
+class Allergen(str, Enum):
+    peanuts = "peanuts"
+    tree_nuts = "tree_nuts"
+    milk = "milk"
+    eggs = "eggs"
+    fish = "fish"
+    shellfish = "shellfish"
+    soy = "soy"
+    gluten = "gluten"
+    sesame = "sesame"
+
+
 class WeightGoal(str, Enum):
     weight_gain = "weight_gain"
     weight_loss = "weight_loss"
@@ -52,6 +64,9 @@ class CaloriesRequest(BaseModel):
 class UserProfile(CaloriesRequest):
     weight_goal: WeightGoal = WeightGoal.maintain
     prefer_local_food: bool = False
+    allergies: set[Allergen] = Field(default_factory=set)
+    # No pork or alcohol. The catalog does not say how meat was slaughtered.
+    halal_only: bool = False
 
 
 class MealRecommendationRequest(BaseModel):

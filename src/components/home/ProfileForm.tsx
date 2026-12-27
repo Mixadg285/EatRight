@@ -2,11 +2,13 @@ import { router } from 'expo-router';
 import { useState } from 'react';
 import { Alert, StyleSheet, Text, TextInput, View } from 'react-native';
 
-import { PillGroup } from '@/components/ui/PillGroup';
+import { MultiPillGroup, PillGroup } from '@/components/ui/PillGroup';
+import { FoodSafetyNote } from '@/components/ui/FoodSafetyNote';
 import { COLORS, FONTS } from '@/constants/theme';
 import { useProfile } from '@/contexts/ProfileContext';
 import {
   ACTIVITY_LEVELS,
+  ALLERGENS,
   DIETARY_PREFERENCES,
   GENDERS,
   WEIGHT_GOALS,
@@ -18,7 +20,7 @@ import { validateBodyMetrics } from '@/utils/validation';
 import { FormStep } from './FormStep';
 import { HomeHeader } from './HomeHeader';
 
-const TOTAL_STEPS = 3;
+const TOTAL_STEPS = 4;
 
 /** Text inputs hold strings, so these three are parsed on submit. */
 type Metrics = { age: string; heightCm: string; weightKg: string };
@@ -42,6 +44,8 @@ const getInitialChoices = (profile: UserProfile | null): Choices => ({
   dietary_preference: profile?.dietary_preference ?? 'Normal',
   weight_goal: profile?.weight_goal ?? 'maintain',
   prefer_local_food: profile?.prefer_local_food ?? false,
+  allergies: profile?.allergies ?? [],
+  halal_only: profile?.halal_only ?? false,
 });
 
 export const ProfileForm = () => {
@@ -161,11 +165,39 @@ export const ProfileForm = () => {
 
         {step === 3 && (
           <FormStep
+            key="restrictions"
+            title="Allergies & Halal"
+            buttonLabel="Next"
+            onSubmit={() => setStep(4)}
+            onBack={() => setStep(2)}
+          >
+            <Text style={styles.label}>Allergies (choose all that apply)</Text>
+            <MultiPillGroup
+              options={ALLERGENS}
+              selected={choices.allergies}
+              onChange={(value) => updateChoice('allergies', value)}
+              getLabel={formatLabel}
+            />
+
+            <Text style={[styles.label, styles.labelSpaced]}>Halal</Text>
+            <PillGroup
+              options={[false, true]}
+              selected={choices.halal_only}
+              onSelect={(value) => updateChoice('halal_only', value)}
+              getLabel={(isHalal) => (isHalal ? 'No Pork or Alcohol' : 'No Restriction')}
+            />
+
+            <FoodSafetyNote allergies={choices.allergies} halalOnly={choices.halal_only} />
+          </FormStep>
+        )}
+
+        {step === 4 && (
+          <FormStep
             key="goal"
             title="Your Goal"
             buttonLabel="Generate Meal Plan"
             onSubmit={handleSubmit}
-            onBack={() => setStep(2)}
+            onBack={() => setStep(3)}
             isSubmitting={isSubmitting}
           >
             <Text style={styles.label}>Weight Goal</Text>

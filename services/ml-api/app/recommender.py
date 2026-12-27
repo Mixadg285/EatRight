@@ -1,12 +1,12 @@
 """Chooses foods for a meal plan and finds foods similar to a given one."""
 
-from typing import Optional
+from typing import Collection, Optional
 
 import numpy as np
 import pandas as pd
 
 from .catalog import MACROS
-from .schemas import DietaryPreference, MealRecommendationRequest, MealType
+from .schemas import Allergen, DietaryPreference, MealRecommendationRequest, MealType
 
 # Share of the daily calories given to each meal.
 MEAL_SHARES = {
@@ -15,7 +15,8 @@ MEAL_SHARES = {
     MealType.dinner: 0.273,
     MealType.snack: 0.091,
 }
-CALORIE_TOLERANCE = 0.15
+# Try the closest foods first, and look further only if nothing fits.
+CALORIE_TOLERANCES = (0.15, 0.25)
 
 # One-hot meal columns, in the order the KNN model was trained on.
 KNN_MEAL_ORDER = [
@@ -34,10 +35,17 @@ class Recommender:
         self.knn = knn
 
     def build_meal_plan(
-        self, daily_calories: float, diet: DietaryPreference, prefer_local: bool
+        self,
+        daily_calories: float,
+        diet: DietaryPreference,
+        prefer_local: bool,
+        allergies: Collection[Allergen] = (),
+        halal_only: bool = False,
     ) -> dict[str, list[dict]]:
         return {
-            meal.value: self.pick_food(daily_calories * share, meal, diet, prefer_local)
+            meal.value: self.pick_food(
+                daily_calories * share, meal, diet, prefer_local, allergies, halal_only
+            )
             for meal, share in MEAL_SHARES.items()
         }
 
@@ -47,32 +55,38 @@ class Recommender:
         meal: MealType,
         diet: DietaryPreference,
         prefer_local: bool = False,
+        allergies: Collection[Allergen] = (),
+        halal_only: bool = False,
     ) -> list[dict]:
         """Pick one food near the calorie target, favouring the closest ones.
 
-        The result is a list, which is empty when nothing matches.
+        The result is a list, which is empty when nothing matches. Diet, allergy
+        and halal limits are never relaxed to fill a meal.
         """
         foods = self.foods
-        lower = target_calories * (1 - CALORIE_TOLERANCE)
-        upper = target_calories * (1 + CALORIE_TOLERANCE)
-        matches = foods[
-            foods["in_meal_plans"]
-            & foods["Calories"].between(lower, upper)
-            & (foods["Meal_type"] == meal.value)
-        ]
-
+        allowed = foods["in_meal_plans"] & (foods["Meal_type"] == meal.value)
         if diet == DietaryPreference.vegan:
-            matches = matches[matches["is_vegan"]]
+            allowed &= foods["is_vegan"]
         elif diet == DietaryPreference.vegetarian:
-            matches = matches[matches["is_vegetarian"]]
+            allowed &= foods["is_vegetarian"]
+        if allergies:
+            allowed &= foods["allergens"].map(set(allergies).isdisjoint)
+        if halal_only:
+            allowed &= ~foods["pork_or_alcohol"]
+
+        for tolerance in CALORIE_TOLERANCES:
+            lower = target_calories * (1 - tolerance)
+            upper = target_calories * (1 + tolerance)
+            matches = foods[allowed & foods["Calories"].between(lower, upper)]
+            if not matches.empty:
+                break
+        else:
+            return []
 
         if prefer_local:
             local = matches[matches["Food_type"] == "Local"]
             if not local.empty:
                 matches = local
-
-        if matches.empty:
-            return []
 
         chosen = np.random.choice(
             matches.index,

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 
 import { useMealPlan } from '@/contexts/MealPlanContext';
 import { useProfile } from '@/contexts/ProfileContext';
@@ -15,6 +15,7 @@ export const useMealPlanGenerator = () => {
   const { profile } = useProfile();
   const { plans, setPlans } = useMealPlan();
   const [attempt, setAttempt] = useState(0);
+  const plannedProfile = useRef<UserProfile | null>(null);
   const [outcome, setOutcome] = useState<Outcome | null>(null);
 
   useEffect(() => {
@@ -24,12 +25,15 @@ export const useMealPlanGenerator = () => {
     fetchMealPlans(profile, PLAN_DAYS)
       .then((nextPlans) => {
         if (!isCurrent) return;
+        plannedProfile.current = profile;
         setPlans(nextPlans);
         setOutcome({ profile, attempt, hasFailed: false });
       })
       .catch((error) => {
         if (!isCurrent) return;
         console.error('Could not generate a meal plan:', error);
+        // Never keep showing a plan made for other allergies or another diet.
+        if (plannedProfile.current !== profile) setPlans([]);
         setOutcome({ profile, attempt, hasFailed: true });
       });
 

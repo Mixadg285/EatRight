@@ -13,6 +13,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { CalorieCard } from '@/components/planner/CalorieCard';
 import { DayCarousel } from '@/components/planner/DayCarousel';
+import { FoodSafetyNote } from '@/components/ui/FoodSafetyNote';
 import { ErrorMessage } from '@/components/ui/ErrorMessage';
 import { COLORS, FONTS } from '@/constants/theme';
 import { useProfile } from '@/contexts/ProfileContext';
@@ -43,6 +44,9 @@ export default function PlannerScreen() {
         <CalorieCard calories={plans[0]?.predicted_calories} />
         {hasFailed && (
           <ErrorMessage message="Unable to reach the meal planning server." onRetry={generate} />
+        )}
+        {plans.length > 0 && profile && (
+          <FoodSafetyNote allergies={profile.allergies} halalOnly={profile.halal_only} />
         )}
         {plans.length > 0 && <DayCarousel plans={plans} screenPadding={SCREEN_PADDING} />}
         {plans.length === 0 && !hasFailed && (
