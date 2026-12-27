@@ -141,7 +141,8 @@ services/
 ## Known limitations
 
 - The model training code and evaluation results are not in this repository, so no accuracy is claimed.
-- The similar-foods model knows only the first 650 foods in the catalog. Meal plans use all 1,125.
+- The similar-foods model knows only the first 650 foods in the catalog. Meal plans use 950 of the 1,125: the rest are drinks, sauces or foods whose calories clearly contradict their macros.
+- Diet labels were corrected by dish name, not by recipe, so they are not a guarantee. There is no allergy filter.
 - The ML API has no authentication or rate limiting. Add both before hosting it publicly.
 - The Terms of Service and Privacy Policy on the sign-in screen are placeholders.
 

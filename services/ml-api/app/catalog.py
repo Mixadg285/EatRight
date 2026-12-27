@@ -22,7 +22,7 @@ def load_food_catalog(path: Path = CATALOG_PATH) -> pd.DataFrame:
     for column in ("Food_name", "Food_type"):
         foods[column] = foods[column].astype(str).str.strip()
     foods["Meal_type"] = foods["Meal_type"].astype(str).str.strip().str.title()
-    for column in ("is_vegan", "is_vegetarian"):
+    for column in ("is_vegan", "is_vegetarian", "in_meal_plans"):
         foods[column] = foods[column].astype(str).str.strip().str.lower() == "true"
     foods[MACROS] = foods[MACROS].apply(pd.to_numeric, errors="coerce")
     return foods.dropna(subset=MACROS).reset_index(drop=True)

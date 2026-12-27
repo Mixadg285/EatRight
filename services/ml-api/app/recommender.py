@@ -56,7 +56,9 @@ class Recommender:
         lower = target_calories * (1 - CALORIE_TOLERANCE)
         upper = target_calories * (1 + CALORIE_TOLERANCE)
         matches = foods[
-            foods["Calories"].between(lower, upper) & (foods["Meal_type"] == meal.value)
+            foods["in_meal_plans"]
+            & foods["Calories"].between(lower, upper)
+            & (foods["Meal_type"] == meal.value)
         ]
 
         if diet == DietaryPreference.vegan:

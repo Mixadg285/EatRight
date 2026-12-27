@@ -1,0 +1,671 @@
+﻿issue,confidence,food_name,current,suggestion,your_decision,reason,kcal_from_macros,protein,carbohydrates,fats,food_type,meal_type,csv_line
+diet_label,certain,Capati,"vegan=True, vegetarian=False","vegan=True, vegetarian=True",applied,Marked vegan but not vegetarian,,,,,Local,Breakfast,602
+diet_label,certain,Dosai,"vegan=True, vegetarian=False","vegan=True, vegetarian=True",applied,Marked vegan but not vegetarian,,,,,Local,Breakfast,603
+diet_label,certain,Breakfast burrito with eggs and vegetables,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Breakfast,76
+diet_label,certain,Cider & Honey Kohlrabi Slaw with Radicchio,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Local,Breakfast,815
+diet_label,certain,Cottage cheese with fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Snack,497
+diet_label,certain,Eggs with whole wheat toast and fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Breakfast,110
+diet_label,certain,Eggs with whole-wheat toast and fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Breakfast,99
+diet_label,certain,Fruit and cheese,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Snack,514
+diet_label,certain,Fruit and yogurt,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Snack,515
+diet_label,certain,Fruit and yogurt,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Snack,579
+diet_label,certain,Fruit and yogurt parfait,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Breakfast,90
+diet_label,certain,Fruit salad with Greek yogurt,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Snack,587
+diet_label,certain,Fruit salad with yogurt,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Breakfast,112
+diet_label,certain,Fruit salad with yogurt,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Snack,501
+diet_label,certain,Fruit with cottage cheese,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Snack,569
+diet_label,certain,Fruit with yogurt,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Snack,555
+diet_label,certain,Greek Yogurt with Berries and Nuts,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Breakfast,104
+diet_label,certain,Greek yogurt with almonds and fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Snack,596
+diet_label,certain,Greek yogurt with berries and nuts,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Breakfast,41
+diet_label,certain,Greek yogurt with fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Snack,490
+diet_label,certain,Greek yogurt with fruit and granola,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Breakfast,19
+diet_label,certain,Greek yogurt with fruit and granola,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Snack,508
+diet_label,certain,Greek yogurt with fruit and nuts,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Snack,527
+diet_label,certain,Greek yogurt with granola and fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Breakfast,5
+diet_label,certain,Greek yogurt with nuts,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Snack,601
+diet_label,certain,Greek yogurt with nuts and seeds,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Snack,521
+diet_label,certain,Greek yogurt with protein powder and fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Breakfast,52
+diet_label,certain,Saag Paneer,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Local,Lunch,882
+diet_label,certain,Scrambled eggs with vegetables and whole-wheat toast,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Breakfast,37
+diet_label,certain,Scrambled eggs with whole wheat toast and fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Breakfast,21
+diet_label,certain,Scrambled eggs with whole-wheat toast and fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Breakfast,116
+diet_label,certain,Vegetable frittata,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Dinner,395
+diet_label,certain,Yogurt parfait with granola and fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Breakfast,61
+diet_label,certain,Yogurt with fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Snack,566
+diet_label,certain,Yogurt with fruit and granola,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Breakfast,43
+diet_label,certain,Yogurt with fruit and granola,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Snack,557
+diet_label,certain,Yogurt with granola and fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,"Name contains egg, dairy or honey",,,,,Global,Breakfast,68
+diet_label,certain,"'The Food Matters Cookbook': Spicy Fried Rice with Bean Sprouts, Chicken, and Peanuts Recipe","vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Breakfast,880
+diet_label,certain,Basil Thai Noodles with Bison and Zucchini + Spicy Quick Pickled Cucumber,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Breakfast,788
+diet_label,certain,Beef and Chinese Broccoli Chow Fun Recipe,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Breakfast,890
+diet_label,certain,Cockerel in Riesling Mushroom Sauce with Ribbon Noodles,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Snack,1122
+diet_label,certain,Curry Noodles With Chicken (Kuai-Tiao Kaeng Sai Kai) From 'Simple Thai Food',"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Lunch,896
+diet_label,certain,Easy Pot Roast Crock Pot recipes,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Lunch,701
+diet_label,certain,Eggs with whole-wheat toast and bacon,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Global,Breakfast,45
+diet_label,certain,"Halibut ""Lobster"" Roll with Green Goddess Slaw","vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Dinner,1082
+diet_label,certain,Har Gow,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Lunch,1115
+diet_label,certain,Korean Stewed Tofu with a Green Onion Salad and Crisp Bacon,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Snack,854
+diet_label,certain,Lots O'Laksa (Malaysian-Style Chicken Soup),"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Breakfast,843
+diet_label,certain,Mediterranean Cornish Hens,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Lunch,994
+diet_label,certain,Mediterranean Tuna-Noodle Casserole,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Dinner,995
+diet_label,certain,Mediterranean Tuna-Noodle Casserole recipes,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Dinner,997
+diet_label,certain,"Moo Goo Gai Pan | Keto, Gluten Free","vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Dinner,972
+diet_label,certain,Pineapple and Shrimp Fried Quinoa recipes,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Breakfast,780
+diet_label,certain,Recipe: Sesame Ginger Shrimp and Cabbage Stew,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Lunch,886
+diet_label,certain,Scrambled eggs with bacon and whole-wheat toast,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Global,Breakfast,34
+diet_label,certain,Seared Fresh Sardines and Tomato Soup,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Snack,999
+diet_label,certain,Sesame Pineapple Sausage Bites,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Snack,711
+diet_label,certain,Steak with baked potato and green beans,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Global,Dinner,359
+diet_label,certain,Steak with mashed potatoes and green beans,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Global,Dinner,371
+diet_label,certain,Steak with roasted vegetables,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Global,Dinner,328
+diet_label,certain,Steak with roasted vegetables and brown rice,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Global,Dinner,406
+diet_label,certain,Steak with roasted vegetables and sweet potato,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Global,Dinner,416
+diet_label,certain,Steak with sweet potato and green beans,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Global,Dinner,368
+diet_label,certain,Stir-Fried Garlic Eggplant with Ground Pork Recipe,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Breakfast,864
+diet_label,certain,Thai Turkey Salad,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Local,Snack,1117
+diet_label,certain,Tuna salad sandwich on whole-wheat bread with a side of fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Global,Lunch,285
+diet_label,certain,Tuna with quinoa and roasted vegetables,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Global,Dinner,358
+diet_label,certain,Turkey and veggie wrap with whole-wheat tortilla,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Global,Lunch,306
+diet_label,certain,Turkey sandwich on whole wheat bread with vegetables,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Global,Lunch,140
+diet_label,certain,Turkey sandwich on whole-wheat bread with vegetables,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,Name contains meat or fish,,,,,Global,Lunch,206
+diet_label,certain,Vegan Keto-Friendly Thai Yellow Curry,"vegan=False, vegetarian=True","vegan=True, vegetarian=True",applied,"Name says vegan, label says no",,,,,Local,Dinner,942
+diet_label,check,Almond milk with banana and chia seeds,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,564
+diet_label,check,Almonds,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,556
+diet_label,check,Apple slices with almond butter,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,513
+diet_label,check,Apple with almond butter,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,491
+diet_label,check,Banana,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,560
+diet_label,check,Banana with almond butter,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,509
+diet_label,check,Bean burgers with sweet potato fries,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Dinner,456
+diet_label,check,Bean burrito with brown rice,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,174
+diet_label,check,Bean burrito with brown rice,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Dinner,464
+diet_label,check,Bean burrito with brown rice and salsa,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,231
+diet_label,check,Black Bean Burgers on Whole Wheat Buns,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Dinner,474
+diet_label,check,Black bean and sweet potato burrito,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,238
+diet_label,check,Black bean burger on a whole grain bun,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,214
+diet_label,check,Black bean burger on a whole wheat bun,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,125
+diet_label,check,Black bean burger on a whole wheat bun with salad,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,287
+diet_label,check,Black bean burger on a whole-grain bun,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,288
+diet_label,check,Black bean burger on a whole-wheat bun,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,150
+diet_label,check,Black bean burger on a whole-wheat bun with a side salad,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,284
+diet_label,check,Black bean burger on a whole-wheat bun with salad,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,268
+diet_label,check,Black bean burger on a wholegrain bun,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,135
+diet_label,check,Black bean burger on whole wheat bun with salad,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,262
+diet_label,check,Black bean burger on whole-wheat bun,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,250
+diet_label,check,Black bean burger on whole-wheat bun with avocado,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Dinner,384
+diet_label,check,Black bean burger on whole-wheat bun with salad,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,229
+diet_label,check,Black bean burger with a side salad,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,207
+diet_label,check,Black bean burger with sweet potato fries,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,162
+diet_label,check,Black bean burger with sweet potato fries,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Dinner,444
+diet_label,check,Black bean burger with whole wheat bun,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,184
+diet_label,check,Black bean burger with whole-wheat bun and salad,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,169
+diet_label,check,Black bean burgers on whole-wheat buns,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Dinner,354
+diet_label,check,Black bean burgers on whole-wheat buns with a side salad,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,277
+diet_label,check,Black bean burgers on whole-wheat buns with salad,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,180
+diet_label,check,Black bean burgers on wholegrain buns,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Dinner,433
+diet_label,check,Black bean burgers with avocado,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Dinner,390
+diet_label,check,Black bean burgers with roasted sweet potatoes and a green salad,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Dinner,392
+diet_label,check,Black bean burgers with salad,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Dinner,340
+diet_label,check,Black bean burgers with sweet potato fries,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,158
+diet_label,check,Black bean burgers with sweet potato fries,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Dinner,335
+diet_label,check,Black bean salad,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,132
+diet_label,check,Black bean salad with mixed greens,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,218
+diet_label,check,Black bean soup with whole grain bread,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,213
+diet_label,check,Black bean soup with whole wheat bread,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Lunch,176
+diet_label,check,Black bean soup with whole-grain bread,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Dinner,419
+diet_label,check,Carrot sticks with hummus,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,537
+diet_label,check,Chinese Vegetarian Chicken,"vegan=False, vegetarian=False","vegan=False, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Local,Snack,1055
+diet_label,check,Dark chocolate with almonds,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,572
+diet_label,check,Energy bar,"vegan=False, vegetarian=False","vegan=False, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,498
+diet_label,check,Hummus with carrots and cucumber,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,553
+diet_label,check,Hummus with wholegrain crackers,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,565
+diet_label,check,"Marinated zucchini noodles with tomato basil sauce, dried baby tomatoes + garlic portobello meatless balls","vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Local,Snack,1123
+diet_label,check,Overnight oats with berries and chia seeds,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Breakfast,78
+diet_label,check,Pasta with marinara sauce,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Dinner,488
+diet_label,check,Popcorn,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,502
+diet_label,check,Popcorn with a sprinkle of cinnamon,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,545
+diet_label,check,Popcorn with a touch of olive oil,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,563
+diet_label,check,Protein Shake with Banana,"vegan=False, vegetarian=False","vegan=False, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,595
+diet_label,check,Protein bar,"vegan=False, vegetarian=False","vegan=False, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,505
+diet_label,check,Protein shake,"vegan=False, vegetarian=False","vegan=False, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,496
+diet_label,check,Protein shake with almond butter,"vegan=False, vegetarian=False","vegan=False, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,543
+diet_label,check,Protein shake with banana,"vegan=False, vegetarian=False","vegan=False, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,517
+diet_label,check,Protein shake with milk and banana,"vegan=False, vegetarian=False","vegan=False, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,540
+diet_label,check,Protein smoothie,"vegan=False, vegetarian=False","vegan=False, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,574
+diet_label,check,Protein smoothie with almond milk and banana,"vegan=False, vegetarian=False","vegan=False, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,548
+diet_label,check,Protein smoothie with banana and spinach,"vegan=False, vegetarian=False","vegan=False, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,584
+diet_label,check,Quinoa porridge with berries,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Breakfast,100
+diet_label,check,Smoothie with protein powder,"vegan=False, vegetarian=False","vegan=False, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Breakfast,122
+diet_label,check,Smoothie with protein powder,"vegan=False, vegetarian=False","vegan=False, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,503
+diet_label,check,Tempeh stir-fry with brown rice,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Dinner,443
+diet_label,check,Trail mix,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,492
+diet_label,check,Trail mix,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,562
+diet_label,check,Trail mix with almonds and dried cranberries,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,535
+diet_label,check,Whole-grain crackers with hummus,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Snack,552
+diet_label,check,Wholegrain toast with avocado,"vegan=False, vegetarian=False","vegan=True, vegetarian=True",applied,"Marked not vegetarian, but no meat or fish in the name",,,,,Global,Breakfast,11
+diet_label,check,Crisp Tofu and Thai Cucumber Raita,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Local,Snack,770
+diet_label,check,Gluten Free Green Bean Casserole,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Local,Snack,784
+diet_label,check,Kohlrabi Fritters,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Local,Dinner,797
+diet_label,check,Lentil and vegetable curry with brown rice and naan bread,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Lunch,259
+diet_label,check,Naan,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Local,Snack,758
+diet_label,check,Oatmeal with Protein Powder and Berries,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Breakfast,106
+diet_label,check,Oatmeal with protein powder,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Breakfast,77
+diet_label,check,Oatmeal with protein powder and banana,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Breakfast,86
+diet_label,check,Oatmeal with protein powder and berries,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Breakfast,35
+diet_label,check,Oatmeal with protein powder and fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Breakfast,14
+diet_label,check,Pancakes with fruit and nuts,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Breakfast,91
+diet_label,check,Pancakes with fruit and syrup,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Breakfast,28
+diet_label,check,Protein bar with nuts,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Snack,536
+diet_label,check,Protein pancakes with fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Breakfast,69
+diet_label,check,Protein pancakes with fruit and nuts,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Breakfast,7
+diet_label,check,Protein pancakes with fruit and syrup,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Breakfast,54
+diet_label,check,Protein shake with fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Snack,524
+diet_label,check,Protein shake with fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Snack,578
+diet_label,check,Protein shake with fruit and greens,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Snack,571
+diet_label,check,Protein shake with fruit and nuts,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Snack,580
+diet_label,check,Protein shake with fruit and nuts,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Snack,581
+diet_label,check,Protein shake with fruit and spinach,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Snack,547
+diet_label,check,Protein smoothie with fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Snack,575
+diet_label,check,Protein smoothie with fruit and spinach,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Breakfast,60
+diet_label,check,Smoothie with fruit and protein powder,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Breakfast,79
+diet_label,check,Smoothie with protein powder and fruit,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Snack,519
+diet_label,check,Thai Curry Ice Cream,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Local,Breakfast,834
+diet_label,check,The Occasional Vegetarian's Bibimbap,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Local,Breakfast,883
+diet_label,check,Tofu B?nh M?,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Local,Breakfast,888
+diet_label,check,Tofu Pesto,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Local,Dinner,856
+diet_label,check,Tofu omelet with spinach,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Breakfast,51
+diet_label,check,Vegetable lasagna with salad,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Global,Dinner,428
+diet_label,check,Veggie Masala Burgers with Cilantro Chutney Aioli,"vegan=True, vegetarian=True","vegan=False, vegetarian=True",applied,Usually made with egg or dairy,,,,,Local,Breakfast,895
+diet_label,check,"""Chorizo"" Tacos From 'The VB6 Cookbook'","vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Dinner,795
+diet_label,check,10-Minute Egg Drop Soup,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Breakfast,1034
+diet_label,check,5 Minute Keto Egg Drop Soup recipes,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Breakfast,947
+diet_label,check,Baby Bok Choy Salad with Mama O's Kimchi Paste,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,735
+diet_label,check,Biriyani,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,1015
+diet_label,check,Braised Stuffed Tofu,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Lunch,1071
+diet_label,check,Butternut Squash 'Chawanmushi',"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,1040
+diet_label,check,Dumplings: those little Humpty-Dumptys,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Dinner,1124
+diet_label,check,Keto Egg Drop Soup,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Breakfast,908
+diet_label,check,Keto Egg Foo Young,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Breakfast,918
+diet_label,check,Keto Eggplant Burgers Recipe (Chinese Qiezi He),"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Breakfast,958
+diet_label,check,Keto Lo Mein - Low Carb & Gluten Free,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Breakfast,971
+diet_label,check,Keto Low Carb Curry recipes,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Lunch,938
+diet_label,check,Keto Malaysian Curry Puffs / Karipap recipes,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,955
+diet_label,check,Keto Thai Red Curry Paste,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Dinner,933
+diet_label,check,Kimchi Udon Noodle Soup,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Breakfast,762
+diet_label,check,Kofta Kari recipes,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Breakfast,680
+diet_label,check,Kuih-Teow Goreng,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Breakfast,605
+diet_label,check,Mak Kimchi,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,767
+diet_label,check,Mee Goreng,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Breakfast,608
+diet_label,check,Mee-Hoon Goreng,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Breakfast,611
+diet_label,check,Mother-in-Law's Signature Kimchi from 'The Kimchi Cookbook',"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Breakfast,894
+diet_label,check,Mulligatawny Soup,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,1064
+diet_label,check,Pad See Ew,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Breakfast,1054
+diet_label,check,"Pad Thai Recipe (Grain-Free, Paleo, Gluten Free)","vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Lunch,682
+diet_label,check,Pad Thai Redux,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,876
+diet_label,check,Paleo Egg Drop Soup,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Breakfast,719
+diet_label,check,Paleo Fried Rice,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,699
+diet_label,check,Paleo Pad Thai,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Lunch,709
+diet_label,check,Paleo Pad Thai with Zucchini Noodles,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,664
+diet_label,check,Paleo Vindaloo recipes,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,708
+diet_label,check,Phat Phrik Khing With Tofu and Long Beans (Thai Dry-Curry Stir-Fry) Recipe,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,892
+diet_label,check,Pineapple Fried Rice,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Breakfast,1079
+diet_label,check,Popcorn with a sprinkle of parmesan cheese,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Global,Snack,577
+diet_label,check,"Potato, Leek and Parmesan Cheese Dumplings","vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,1016
+diet_label,check,Potstickers with Spicy Dipping Sauce,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,1116
+diet_label,check,Roti with Curried Filling,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,1046
+diet_label,check,Satay noodle soup,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,809
+diet_label,check,Savory Chinese Soybean Milk Soup,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Breakfast,1036
+diet_label,check,Simple Egg Drop Soup recipes,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Breakfast,674
+diet_label,check,Soondubu Jjigae (Korean Soft Tofu Stew) Recipe,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Lunch,796
+diet_label,check,Spicy Thai Peanut Kelp Noodle Pad Thai,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Lunch,663
+diet_label,check,Sticky Sesame Wings,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Lunch,1073
+diet_label,check,Sticky Sesame Wings recipes,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Lunch,1083
+diet_label,check,Thai Red Curry,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,687
+diet_label,check,The Addictive Pot Stickers,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Lunch,1088
+diet_label,check,Tom Kha Udon Soup With Mushrooms Recipe,"vegan=True, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,866
+diet_label,check,Vietnamese Pho Pressure Cooker (Noodle Soup),"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,654
+diet_label,check,Vietnamese Spring Rolls (Paleo) recipes,"vegan=False, vegetarian=True","vegan=False, vegetarian=False",applied,"Usually made with meat, fish or their sauce or stock",,,,,Local,Snack,667
+alcohol,check,Buddha bowl with grilled tofu and gluten-free white beer,,leave out of meal plans,left out of meal plans,Name mentions alcohol,,,,,Local,Lunch,844
+alcohol,check,Cockerel in Riesling Mushroom Sauce with Ribbon Noodles,,leave out of meal plans,left out of meal plans,Name mentions alcohol,,,,,Local,Snack,1122
+alcohol,check,"Gardein ""Chicken"" Scaloppini with Shiitake Sake Sauce, Pea Shoots, and Udon Noodle Cakes",,leave out of meal plans,left out of meal plans,Name mentions alcohol,,,,,Local,Snack,874
+alcohol,check,Singapore Sling,,leave out of meal plans,left out of meal plans,Name mentions alcohol,,,,,Local,Snack,1042
+alcohol,check,The Singapore Sling,,leave out of meal plans,left out of meal plans,Name mentions alcohol,,,,,Local,Snack,1045
+not_a_meal,check,Asian Ketchup ? ?Cheater Method?,,leave out of meal plans,left out of meal plans,"Drink, sauce or condiment",,,,,Local,Dinner,1085
+not_a_meal,check,Coconut chutney,,leave out of meal plans,left out of meal plans,"Drink, sauce or condiment",,,,,Local,Dinner,789
+not_a_meal,check,Far-Out Curry Dip,,leave out of meal plans,left out of meal plans,"Drink, sauce or condiment",,,,,Local,Snack,1031
+not_a_meal,check,Golden Milk Tea,,leave out of meal plans,left out of meal plans,"Drink, sauce or condiment",,,,,Local,Snack,1019
+not_a_meal,check,Keto Sriracha Mayo,,leave out of meal plans,left out of meal plans,"Drink, sauce or condiment",,,,,Local,Lunch,905
+not_a_meal,check,Keto Thai Red Curry Paste,,leave out of meal plans,left out of meal plans,"Drink, sauce or condiment",,,,,Local,Dinner,933
+not_a_meal,check,Peanut-Tamarind Dipping Sauce for Spring Rolls or Satay Recipe,,leave out of meal plans,left out of meal plans,"Drink, sauce or condiment",,,,,Local,Snack,753
+not_a_meal,check,Pok Pok's Rhubarb Blush Recipe,,leave out of meal plans,left out of meal plans,"Drink, sauce or condiment",,,,,Local,Snack,1029
+not_a_meal,check,Priya's Keto Avocado Garlic Chutney - Step by Step Recipe,,leave out of meal plans,left out of meal plans,"Drink, sauce or condiment",,,,,Local,Snack,980
+not_a_meal,check,Pumpkin Chutney,,leave out of meal plans,left out of meal plans,"Drink, sauce or condiment",,,,,Local,Dinner,1126
+not_a_meal,check,Raita (Indian Yogurt and Cucumber Condiment),,leave out of meal plans,left out of meal plans,"Drink, sauce or condiment",,,,,Local,Snack,1018
+not_a_meal,check,Sesame Orange Vinaigrette,,leave out of meal plans,left out of meal plans,"Drink, sauce or condiment",,,,,Local,Dinner,695
+not_a_meal,check,Singapore Sling,,leave out of meal plans,left out of meal plans,"Drink, sauce or condiment",,,,,Local,Snack,1042
+not_a_meal,check,The Singapore Sling,,leave out of meal plans,left out of meal plans,"Drink, sauce or condiment",,,,,Local,Snack,1045
+not_a_meal,check,Whole30? Sriracha,,leave out of meal plans,left out of meal plans,"Drink, sauce or condiment",,,,,Local,Snack,656
+calories,certain,Lentil stew with brown rice,1300 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 104%,637.0,29.0,110.0,9.0,Global,Lunch,248
+calories,certain,Quinoa salad with grilled chicken and vegetables,661 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 108%,318.0,29.0,28.0,10.0,Global,Lunch,210
+calories,certain,Tofu scramble with spinach and avocado,611 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 108%,294.0,32.0,10.0,14.0,Global,Lunch,147
+calories,certain,Vegan pasta with vegetables and sauce,1670 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 108%,802.0,40.4,47.5,50.0,Global,Dinner,322
+calories,certain,Lentil stew with whole wheat bread,403 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 113%,189.0,18.0,23.0,2.8,Global,Dinner,411
+calories,certain,Vegan overnight oats with chia seeds and berries,398 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 114%,186.0,14.0,28.0,2.0,Global,Breakfast,59
+calories,certain,Chicken breast with quinoa and steamed vegetables,909 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 115%,423.0,45.0,36.0,11.0,Global,Lunch,166
+calories,certain,Mixed greens salad with chickpeas and tahini dressing,500 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 115%,233.0,26.0,12.0,9.0,Global,Lunch,263
+calories,certain,Tuna salad with whole-wheat bread,570 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 116%,264.0,28.0,11.0,12.0,Global,Lunch,281
+calories,certain,Chicken breast salad with mixed greens and avocado,740 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 119%,338.0,33.0,20.0,14.0,Global,Lunch,256
+calories,certain,Vegetarian chili with a side salad,670 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 126%,296.0,29.0,27.0,8.0,Global,Lunch,161
+calories,certain,Quinoa Salad with Grilled Vegetables,650 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 135%,277.0,24.0,25.0,9.0,Global,Lunch,294
+calories,certain,Tuna salad sandwich on whole grain bread,671 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 135%,285.0,26.0,16.0,13.0,Global,Lunch,298
+calories,certain,Lentil and vegetable soup with whole grain bread,480 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 147%,194.0,16.5,14.0,8.0,Global,Lunch,258
+calories,certain,Lentil and vegetable curry with brown rice and naan bread,639 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 148%,258.0,7.0,35.0,10.0,Global,Lunch,259
+calories,certain,Grilled Steak with Sweet Potato Fries,1440 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 151%,573.0,4.0,56.0,37.0,Global,Dinner,475
+calories,certain,Lentil and Vegetable Curry with Brown Rice,544 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 159%,210.0,20.0,10.0,10.0,Global,Lunch,296
+calories,certain,Baked fish with steamed vegetables,678 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 168%,253.0,29.0,23.0,5.0,Global,Dinner,449
+calories,certain,Tofu and vegetable stir-fry with brown rice,1245 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 168%,465.0,19.0,59.0,17.0,Global,Breakfast,47
+calories,certain,Quinoa salad with grilled vegetables,500 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 169%,186.0,1.0,14.0,14.0,Global,Dinner,438
+calories,certain,Tofu and vegetable stir-fry with brown rice,454 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 177%,164.0,6.0,8.0,12.0,Global,Lunch,152
+calories,certain,Vegan lasagna,1079 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 180%,385.0,13.1,54.0,13.0,Global,Dinner,451
+calories,certain,Vegetable stir-fry with quinoa,702 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 201%,233.0,17.0,30.0,5.0,Global,Dinner,458
+calories,certain,Vegan lentil stew with brown rice,850 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 205%,279.0,23.0,31.0,7.0,Global,Lunch,188
+calories,certain,Tofu stir-fry with brown rice,1140 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 214%,363.0,11.0,10.0,31.0,Global,Dinner,349
+calories,certain,Lentil soup with whole-wheat bread,700 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 218%,220.0,13.0,24.0,8.0,Global,Lunch,149
+calories,certain,Chickpea pasta salad with vegetables,550 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 220%,172.0,14.0,11.0,8.0,Global,Lunch,237
+calories,certain,Tofu and vegetable stir-fry,374 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 282%,98.0,7.9,9.0,3.4,Global,Breakfast,13
+calories,certain,Lentil soup with whole wheat bread,950 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 286%,246.0,3.0,45.0,6.0,Global,Dinner,373
+calories,certain,Black bean burgers on whole-wheat buns,989 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 310%,241.0,10.8,27.0,10.0,Global,Dinner,354
+calories,certain,Chickpea salad with mixed greens,611 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 381%,127.0,5.7,5.7,9.0,Global,Lunch,187
+calories,certain,Tofu scramble with whole-wheat toast,1740 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 454%,314.0,14.0,24.0,18.0,Global,Breakfast,24
+calories,certain,Black bean burger on whole wheat bun with salad,450 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 51%,299.0,4.0,37.0,15.0,Global,Lunch,262
+calories,certain,Black bean burgers with sweet potato fries,1021 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 51%,2102.0,87.0,254.0,82.0,Global,Dinner,335
+calories,certain,Lentil and vegetable soup with whole grain bread,346 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 51%,712.0,2.0,59.0,52.0,Global,Dinner,467
+calories,certain,Oatmeal with fruit and nuts,199 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 51%,403.0,39.0,19.0,19.0,Global,Breakfast,23
+calories,certain,Turkey sandwich on whole grain bread,580 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 51%,383.0,29.0,42.0,11.0,Global,Lunch,173
+calories,certain,Beef with sweet potato and green beans,491 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 52%,1033.0,2.0,245.0,5.0,Global,Dinner,478
+calories,certain,Chicken salad sandwich with mixed greens,520 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 52%,343.0,13.0,48.0,11.0,Global,Lunch,156
+calories,certain,Chickpea and vegetable pasta bake,760 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 52%,1584.0,28.0,260.0,48.0,Global,Dinner,386
+calories,certain,Scrambled eggs with whole wheat toast and spinach,393 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 52%,258.0,13.0,20.0,14.0,Global,Breakfast,113
+calories,certain,Tuna salad sandwich on whole wheat bread,840 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 52%,553.0,57.0,52.0,13.0,Global,Lunch,144
+calories,certain,Vegan pasta with marinara sauce and a side salad,210 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 52%,433.0,14.0,20.0,33.0,Global,Dinner,393
+calories,certain,Chicken and vegetable soup,420.5 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 53%,274.0,26.33,26.33,7.0,Global,Lunch,242
+calories,certain,Eggs with whole wheat toast,249 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 53%,533.0,12.8,89.0,14.0,Global,Breakfast,93
+calories,certain,Pasta with marinara sauce and veggies,835 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 53%,1786.0,120.0,250.0,34.0,Global,Dinner,489
+calories,certain,Chicken and vegetable stir-fry with brown rice,732 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 54%,1607.0,77.0,300.0,11.0,Global,Lunch,192
+calories,certain,Chickpea pasta with marinara sauce and vegetables,565 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 54%,1220.0,42.0,200.0,28.0,Global,Dinner,402
+calories,certain,Eggs with wholegrain toast,304 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 54%,662.0,14.0,39.0,50.0,Global,Breakfast,15
+calories,certain,Quinoa bowl with roasted chickpeas and vegetables,165 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 54%,357.0,21.0,21.0,21.0,Global,Dinner,379
+calories,certain,Vegetable stir-fry with brown rice,480 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 54%,1045.0,21.0,220.0,9.0,Global,Lunch,167
+calories,certain,Chickpea and vegetable curry,710 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 55%,1573.0,28.0,300.0,29.0,Global,Dinner,323
+calories,certain,Oatmeal with protein powder and fruit,250 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 55%,557.0,34.0,49.0,25.0,Global,Breakfast,14
+calories,certain,Vegetable stir-fry with tofu and brown rice,780 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 55%,502.0,61.0,15.0,22.0,Global,Dinner,338
+calories,certain,Chicken breast salad with mixed greens,421 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 56%,270.0,28.0,17.0,10.0,Global,Lunch,151
+calories,certain,Quinoa salad with grilled chicken,503 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 56%,1153.0,22.0,219.0,21.0,Global,Dinner,424
+calories,certain,Chicken salad sandwich on whole-wheat bread with a side of mixed greens,230 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 57%,529.0,13.2,92.0,12.0,Global,Lunch,170
+calories,certain,Grilled chicken breast with brown rice,735 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 57%,1718.0,79.0,328.0,10.0,Global,Lunch,136
+calories,certain,Lentil soup with a side salad,400 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 57%,922.0,12.5,200.0,8.0,Global,Lunch,275
+calories,certain,Quinoa bowl with roasted vegetables and chickpeas,1046 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 58%,664.0,27.0,76.0,28.0,Global,Dinner,383
+calories,certain,Tofu scramble with vegetables and whole wheat toast,200 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 58%,480.0,34.0,50.0,16.0,Global,Breakfast,56
+calories,certain,Veggie stir-fry,171 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 58%,409.0,36.0,46.0,9.0,Global,Lunch,308
+calories,certain,Chicken salad with whole grain bread,487 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 59%,1191.0,33.0,240.0,11.0,Global,Lunch,267
+calories,certain,Grilled chicken salad with quinoa,514 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 59%,1259.0,39.0,170.0,47.0,Global,Dinner,426
+calories,certain,Lentil soup with whole-wheat bread and salad,477 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 59%,1168.0,47.0,227.0,8.0,Global,Lunch,227
+calories,certain,Quinoa salad with chickpeas and vegetables,492 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 59%,309.0,10.0,47.0,9.0,Global,Lunch,127
+calories,certain,Tofu scramble with vegan toast and avocado,136 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 59%,329.0,18.0,53.0,5.0,Global,Breakfast,111
+calories,certain,Tofu scramble with veggies and avocado toast,260 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 59%,634.0,24.0,58.0,34.0,Global,Breakfast,115
+calories,certain,Breakfast burrito with beans and vegetables,117 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 60%,294.0,24.0,45.0,2.0,Global,Breakfast,85
+calories,certain,Eggs with wholegrain toast and avocado,394 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 60%,989.0,19.0,91.0,61.0,Global,Breakfast,84
+calories,certain,Oatmeal with protein powder and berries,222 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 60%,553.0,25.0,48.0,29.0,Global,Breakfast,35
+calories,certain,Vegan pizza with vegetables and cashew cheese,711 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 60%,1794.0,43.0,356.0,22.0,Global,Dinner,439
+calories,certain,Steak with sweet potato and asparagus,409 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 61%,254.0,11.0,30.0,10.0,Global,Dinner,337
+calories,certain,Tofu stir-fry with brown rice,323 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 61%,824.0,48.0,131.0,12.0,Global,Lunch,197
+calories,certain,Vegan pasta with vegetables and cashew cream sauce,425 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 61%,1078.0,52.0,150.0,30.0,Global,Dinner,437
+calories,certain,Black bean soup with whole-grain bread,140 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 62%,371.0,28.0,40.0,11.0,Global,Dinner,419
+calories,certain,Lentil and vegetable curry with brown rice,638 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 62%,393.0,37.9,37.9,10.0,Global,Lunch,143
+calories,certain,Tuna salad sandwich on whole-grain bread,430 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 62%,265.0,10.0,27.0,13.0,Global,Lunch,233
+calories,certain,Chicken and vegetable fajitas,310 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 63%,828.0,160.0,20.0,12.0,Global,Lunch,215
+calories,certain,Smoothie with fruit and protein powder,255 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 63%,693.0,53.0,55.0,29.0,Global,Breakfast,79
+calories,certain,Chicken breast with vegetables,565 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 64%,1563.0,47.0,220.0,55.0,Global,Dinner,434
+calories,certain,Chickpea and vegetable curry with brown rice,551 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 64%,1534.0,10.0,351.0,10.0,Global,Lunch,291
+calories,certain,Lentil soup with wholegrain bread,137 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 64%,376.0,4.0,72.0,8.0,Global,Lunch,131
+calories,certain,Oatmeal with Protein Powder and Berries,360 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 64%,220.0,16.0,30.0,4.0,Global,Breakfast,106
+calories,certain,Black bean burger on a whole wheat bun,171 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 65%,491.0,57.0,32.0,15.0,Global,Lunch,125
+calories,certain,Grilled chicken with sweet potato and broccoli,819 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 65%,2320.0,27.0,400.0,68.0,Global,Dinner,410
+calories,certain,Lentil and vegetable curry,326 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 66%,955.0,55.0,150.0,15.0,Global,Dinner,315
+calories,certain,Lentil stew with whole-wheat bread,125 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 66%,368.0,39.0,35.0,8.0,Global,Lunch,276
+calories,certain,Tofu and vegetable stir-fry with brown rice,293 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 66%,865.0,10.0,69.0,61.0,Global,Dinner,425
+calories,certain,Chicken Stir-Fry with Brown Rice,238 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 67%,717.0,16.5,156.0,3.0,Global,Dinner,471
+calories,certain,Chicken breast with brown rice and steamed vegetables,751 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 67%,451.0,53.0,35.0,11.0,Global,Lunch,168
+calories,certain,Tuna salad sandwich on wholegrain bread,570 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 67%,341.0,31.0,25.0,13.0,Global,Lunch,133
+calories,certain,Chicken breast with sweet potato and green beans,72 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 68%,226.0,28.0,25.0,1.6,Global,Dinner,333
+calories,certain,Fish with steamed broccoli,240 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 68%,742.0,56.0,98.0,14.0,Global,Dinner,398
+calories,certain,Beef stew with whole grain bread,140 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 69%,457.0,11.0,56.0,21.0,Global,Dinner,365
+calories,certain,Grilled chicken salad with whole grain bread,385 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 69%,1248.0,35.0,250.0,12.0,Global,Lunch,289
+calories,certain,Oatmeal with plant-based milk and fruit,486 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 69%,287.0,33.0,23.0,7.0,Global,Breakfast,67
+calories,certain,Pancakes with fruit and nuts,162 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 69%,522.0,24.0,84.0,10.0,Global,Breakfast,91
+calories,certain,Chickpea salad sandwich on whole-wheat bread with a side of fruit,472 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 70%,278.0,20.0,27.0,10.0,Global,Lunch,286
+calories,certain,Tofu and quinoa bowl,439 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 70%,1466.0,10.5,194.0,72.0,Global,Dinner,484
+calories,certain,Chicken breast with roasted vegetables and quinoa,192 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 71%,655.0,52.0,24.0,39.0,Global,Dinner,431
+calories,certain,Chicken salad sandwich on whole-wheat bread,162 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 71%,559.0,25.0,90.0,11.0,Global,Lunch,190
+calories,certain,Quinoa salad with chickpeas and avocado,422 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 71%,247.0,11.6,30.0,9.0,Global,Lunch,266
+calories,certain,Tuna salad with whole-wheat bread,141 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 71%,491.0,16.0,91.0,7.0,Global,Dinner,414
+calories,certain,Turkey chili with brown rice,278 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 71%,975.0,20.0,163.0,27.0,Global,Dinner,316
+calories,certain,Vegan lentil burger with sweet potato fries,551 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 71%,322.0,14.3,34.8,14.0,Global,Lunch,302
+calories,certain,Grilled chicken with roasted vegetables,215 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 72%,772.0,85.0,45.0,28.0,Global,Dinner,378
+calories,certain,Lentil stew with brown rice,690 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 72%,402.0,44.0,20.5,16.0,Global,Dinner,356
+calories,certain,Lentil soup with a side of whole-wheat bread,190 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 74%,727.0,19.0,120.0,19.0,Global,Dinner,394
+calories,certain,Chicken breast salad with whole-wheat bread,330 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 75%,1298.0,27.0,275.0,10.0,Global,Lunch,304
+calories,certain,Lentil pasta with vegetables,502 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 75%,287.0,34.0,22.0,7.0,Global,Lunch,128
+calories,certain,Lentil soup with bread,115 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 75%,456.0,21.0,75.0,8.0,Global,Lunch,309
+calories,certain,Tuna salad with whole grain bread,510 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 75%,292.0,23.0,23.0,12.0,Global,Lunch,175
+calories,certain,Lentil pasta with tomato sauce,1220 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 76%,5149.0,2.1,1220.0,29.0,Global,Dinner,380
+calories,certain,Overnight oats with fruit and chia seeds,561 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 76%,319.0,11.0,53.0,7.0,Global,Breakfast,9
+calories,certain,Salmon with quinoa and steamed broccoli,120 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 76%,506.0,20.0,12.0,42.0,Global,Dinner,446
+calories,certain,Vegetable lasagna with salad,1246 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 76%,5205.0,28.2,1246.0,12.0,Global,Dinner,428
+calories,certain,Beef and vegetable skewers with sweet potato fries,105 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 77%,459.0,8.9,36.0,31.0,Global,Dinner,435
+calories,certain,Grilled chicken sandwich with whole-wheat bread,300 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 77%,1281.0,19.0,272.0,13.0,Global,Lunch,153
+calories,certain,Lentil salad with mixed greens,425 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 77%,1853.0,18.0,425.0,9.0,Global,Lunch,216
+calories,certain,Bean and vegetable stir-fry with brown rice,180 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 78%,825.0,6.0,180.0,9.0,Global,Dinner,469
+calories,certain,Black bean salad with mixed greens,342 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 78%,1526.0,26.0,342.0,6.0,Global,Lunch,218
+calories,certain,Fish with roasted vegetables,541 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 78%,2466.0,53.0,541.0,10.0,Global,Dinner,353
+calories,certain,Salmon with steamed vegetables,1191 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 78%,5413.0,63.2,1191.0,44.0,Global,Dinner,367
+calories,certain,Chicken breast with sweet potato and broccoli,550 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 79%,308.0,25.0,25.0,12.0,Global,Lunch,139
+calories,certain,Chickpea and vegetable curry,854 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 79%,478.0,29.0,68.0,10.0,Global,Lunch,157
+calories,certain,Chicken breast with roasted vegetables and sweet potato,443 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 80%,2236.0,17.0,443.0,44.0,Global,Dinner,377
+calories,certain,Lentil stew with whole-grain bread,225 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 80%,1139.0,26.0,240.7,8.0,Global,Lunch,212
+calories,certain,Chicken breast with steamed vegetables,100 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 81%,515.0,31.0,28.0,31.0,Global,Dinner,325
+calories,certain,Chicken breast with sweet potato and broccoli,154 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 81%,801.0,45.0,54.0,45.0,Global,Dinner,382
+calories,certain,Chicken stir fry with brown rice and vegetables,491 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 81%,2526.0,28.0,491.0,50.0,Global,Dinner,418
+calories,certain,Lentil pasta with marinara sauce,206 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 81%,1068.0,25.0,206.0,16.0,Global,Dinner,342
+calories,certain,Salmon with roasted sweet potatoes,482 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 81%,2552.0,48.0,482.0,48.0,Global,Dinner,369
+calories,certain,Steak with roasted vegetables and sweet potato,292 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 81%,1556.0,47.0,270.0,32.0,Global,Dinner,416
+calories,certain,Vegetarian chili with cornbread,186 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 81%,967.0,6.3,186.0,22.0,Global,Dinner,317
+calories,certain,Turkey chili with whole grain bread,50 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 82%,282.0,23.0,16.0,14.0,Global,Dinner,470
+calories,certain,Black bean burgers with sweet potato fries,2065 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 83%,1130.0,40.0,206.5,16.0,Global,Lunch,158
+calories,certain,Protein pancakes with fruit,341 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 83%,1957.0,160.0,300.0,13.0,Global,Breakfast,69
+calories,certain,Chickpea and vegetable pasta,180 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 84%,1102.0,42.0,76.0,70.0,Global,Dinner,366
+calories,certain,Tofu stir-fry with brown rice noodles,663 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 86%,357.0,2.5,43.3,19.3,Global,Dinner,336
+calories,certain,Steak with baked potato,365 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 87%,2839.0,85.0,510.0,51.0,Global,Dinner,482
+calories,certain,Black bean burgers on whole-wheat buns with salad,689 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 88%,367.0,11.0,47.0,15.0,Global,Lunch,180
+calories,certain,Avocado and chickpea salad,483 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 89%,255.0,3.6,40.0,9.0,Global,Lunch,312
+calories,certain,Black bean salad,535 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 90%,282.0,22.0,35.0,6.0,Global,Lunch,132
+calories,certain,Lentil Soup with Whole Wheat Bread,640 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 91%,335.0,50.0,18.0,7.0,Global,Dinner,472
+calories,certain,Lentil and vegetable stew with whole-wheat bread,450 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 91%,235.0,3.6,18.0,16.5,Global,Dinner,405
+calories,certain,Lentil soup with whole grain bread,55 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 91%,592.0,28.0,57.0,28.0,Global,Dinner,465
+calories,certain,Black bean soup with whole grain bread,330 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 93%,171.0,25.0,2.0,7.0,Global,Lunch,213
+calories,certain,Tuna salad sandwich on whole-wheat bread,40 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 93%,600.0,40.0,20.0,40.0,Global,Dinner,376
+calories,certain,Bean and vegetable burrito,10 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 94%,158.0,1.6,15.4,10.0,Global,Dinner,455
+calories,certain,Chicken and vegetable skewers,480 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 94%,248.0,25.0,10.0,12.0,Global,Lunch,239
+calories,certain,Vegetarian chili with brown rice,563 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 95%,288.0,42.0,12.0,8.0,Global,Lunch,194
+calories,certain,Vegetarian lasagna with a side salad,14 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 95%,306.0,14.0,31.0,14.0,Global,Dinner,461
+calories,certain,Lentil and vegetable soup with whole-wheat bread,14 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 96%,332.0,14.0,60.05,4.0,Global,Dinner,372
+calories,certain,Vegan stir-fry with brown rice,17 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 97%,495.0,5.0,22.0,43.0,Global,Dinner,318
+calories,certain,Vegetable stir-fry with brown rice,10 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 97%,387.0,5.0,31.0,27.0,Global,Dinner,314
+calories,certain,Vegan pasta with marinara sauce and vegetables,12 kcal,leave out of meal plans until checked against a source,left out of meal plans,Calories differ from macros by 99%,821.0,17.0,132.0,25.0,Global,Dinner,462
+calories,check,Protein pancakes with fruit and syrup,551 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 20%,693.0,41.0,67.0,29.0,Global,Breakfast,54
+calories,check,Tofu breakfast burrito with whole-wheat tortilla,320 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 20%,266.0,14.6,25.0,12.0,Global,Breakfast,53
+calories,check,Vegetable soup with whole-wheat bread,350 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 20%,291.0,22.0,35.0,7.0,Global,Lunch,273
+calories,check,Black bean burger on a wholegrain bun,395 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 21%,503.0,32.0,60.0,15.0,Global,Lunch,135
+calories,check,Fruit salad with yogurt,232 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 21%,292.0,1.0,36.0,16.0,Global,Breakfast,112
+calories,check,Grilled chicken salad with mixed greens,250 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 21%,316.0,26.0,26.0,12.0,Global,Lunch,123
+calories,check,Protein shake,200 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 21%,165.0,20.0,10.0,5.0,Global,Snack,496
+calories,check,Protein shake with fruit,200 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 21%,165.0,20.0,10.0,5.0,Global,Snack,524
+calories,check,Tofu scramble with spinach and mushrooms,243 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 21%,307.0,32.0,29.0,7.0,Global,Breakfast,96
+calories,check,Turkey chili with sweet potato,1430 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 21%,1182.0,143.0,40.0,50.0,Global,Dinner,381
+calories,check,Vegetarian chili with whole-wheat bread,307 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 21%,390.0,11.0,68.6,8.0,Global,Lunch,189
+calories,check,Yogurt with granola and fruit,353 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 21%,445.0,55.0,45.0,5.0,Global,Breakfast,68
+calories,check,3 eggs with whole-wheat toast and avocado,334 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 22%,426.0,15.5,46.0,20.0,Global,Breakfast,64
+calories,check,Chicken and vegetable stir-fry with brown rice,670 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 22%,855.0,57.3,98.0,26.0,Global,Dinner,331
+calories,check,Chickpea pasta with marinara sauce,760 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 22%,622.0,30.0,85.0,18.0,Global,Dinner,423
+calories,check,Chickpea salad sandwich on whole grain bread,286 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 22%,234.0,12.0,24.0,10.0,Global,Lunch,301
+calories,check,Pancakes with fruit and syrup,220 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 22%,181.0,13.9,20.0,5.0,Global,Breakfast,28
+calories,check,Tofu stir-fry with vegetables,379 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 22%,310.0,10.0,18.0,22.0,Global,Dinner,385
+calories,check,Tuna salad sandwich on whole grain bread with a side of salad,502 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 22%,646.0,22.0,108.0,14.0,Global,Lunch,300
+calories,check,Vegetarian chili,660 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 22%,539.0,20.0,72.0,19.0,Global,Dinner,450
+calories,check,Vegetarian chili with brown rice,219 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 22%,281.0,22.0,23.6,11.0,Global,Dinner,330
+calories,check,Black bean burger with a side salad,520 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 23%,675.0,20.0,115.0,15.0,Global,Lunch,207
+calories,check,Chickpea pasta with tomato sauce,170 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 23%,221.0,20.0,24.0,5.0,Global,Dinner,463
+calories,check,Lentil pasta with tomato sauce and vegetables,1068 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 23%,871.0,4.0,180.0,15.0,Global,Dinner,400
+calories,check,Tofu and vegetable scramble with whole wheat toast,190 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 23%,246.0,10.0,47.0,2.0,Global,Breakfast,49
+calories,check,Tofu scramble with avocado and whole wheat toast,316 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 23%,257.0,14.0,21.0,13.0,Global,Breakfast,75
+calories,check,Tofu scramble with whole-wheat toast and vegetables,346 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 23%,448.0,24.2,54.0,15.0,Global,Breakfast,63
+calories,check,Yogurt with berries and granola,279 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 23%,363.0,10.0,69.0,5.2,Global,Breakfast,65
+calories,check,Black bean burger on a whole-wheat bun with a side salad,414 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 24%,547.0,29.0,74.0,15.0,Global,Lunch,284
+calories,check,Chicken and vegetable stir-fry,420 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 24%,552.0,23.1,43.0,32.0,Global,Dinner,441
+calories,check,Steak with roasted vegetables,1507 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 24%,1994.0,93.1,196.0,93.1,Global,Dinner,328
+calories,check,Tofu omelet with spinach,547 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 24%,441.0,35.0,55.0,9.0,Global,Breakfast,51
+calories,check,Tofu scramble with avocado and whole-wheat toast,220 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 24%,291.0,15.0,24.0,15.0,Global,Breakfast,66
+calories,check,Vegan overnight oats with berries,369 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 24%,485.0,28.0,55.0,17.0,Global,Breakfast,57
+calories,check,Vegetarian chili with whole grain bread,270 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 24%,356.0,14.0,57.0,8.0,Global,Lunch,307
+calories,check,Chickpea pasta with marinara sauce,495 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 25%,660.0,22.3,127.0,7.0,Global,Lunch,235
+calories,check,Oatmeal with berries and flax seeds,333 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 26%,452.0,33.0,44.0,16.0,Global,Breakfast,83
+calories,check,Vegetable stir-fry with tofu,597 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 26%,475.0,3.4,59.0,25.0,Global,Dinner,324
+calories,check,Bean burrito with brown rice and salsa,430 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 27%,338.0,25.0,28.0,14.0,Global,Lunch,231
+calories,check,Black bean burger on a whole-grain bun,240 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 27%,327.0,24.0,24.0,15.0,Global,Lunch,288
+calories,check,Chicken salad sandwich on whole grain bread with a side of fruit,282.8 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 27%,388.0,34.0,36.0,12.0,Global,Lunch,299
+calories,check,Eggs with whole wheat toast and fruit,233 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 27%,320.0,18.0,35.0,12.0,Global,Breakfast,110
+calories,check,Lentil and vegetable curry with brown rice,395 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 27%,544.0,30.0,70.0,16.0,Global,Dinner,341
+calories,check,Lentil soup with whole-grain bread,1770 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 27%,1398.0,17.0,220.0,50.0,Global,Dinner,420
+calories,check,Salmon with roasted vegetables and sweet potato,562.96 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 27%,442.0,28.46,28.46,23.8,Global,Dinner,403
+calories,check,Scrambled eggs with whole wheat toast and fruit,169 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 27%,230.0,27.0,17.0,6.0,Global,Breakfast,21
+calories,check,Steak with baked potato and green beans,489 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 27%,674.0,22.0,52.0,42.0,Global,Dinner,359
+calories,check,Steak with sweet potatoes and broccoli,1202 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 27%,1653.0,273.0,30.0,49.0,Global,Dinner,413
+calories,check,Chickpea and vegetable curry with brown rice,1080 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 28%,842.0,30.0,78.0,45.5,Global,Dinner,370
+calories,check,Chickpea pasta with tomato sauce and spinach,539 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 28%,746.0,40.0,52.0,42.0,Global,Dinner,396
+calories,check,Salmon with sweet potato and broccoli,534 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 28%,740.0,55.0,40.0,40.0,Global,Dinner,357
+calories,check,Tofu and vegetable scramble with whole-wheat toast,441 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 28%,611.0,29.0,45.0,35.0,Global,Breakfast,81
+calories,check,Chicken breast with sweet potato and roasted vegetables,453 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 29%,352.0,43.0,18.0,12.0,Global,Lunch,269
+calories,check,Lentil and vegetable curry with rice,486 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 29%,686.0,36.0,86.0,22.0,Global,Dinner,388
+calories,check,Lentil pasta with vegan pesto sauce,188 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 29%,265.0,18.0,19.0,13.0,Global,Dinner,479
+calories,check,Lentil stew with whole-wheat bread,784 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 29%,1098.0,58.0,104.0,50.0,Global,Dinner,347
+calories,check,Tofu and vegetable stir-fry,573 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 29%,810.0,34.3,130.0,17.0,Global,Dinner,387
+calories,check,Lentil salad with quinoa and mixed greens,480 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 30%,369.0,20.0,52.0,9.0,Global,Lunch,172
+calories,check,Scrambled eggs with whole grain toast,403 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 30%,576.0,25.5,79.0,17.6,Global,Breakfast,103
+calories,check,Tuna Salad Sandwich on Whole Wheat Bread,261 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 30%,372.0,4.7,59.0,13.0,Global,Lunch,293
+calories,check,Vegetable stir-fry with rice noodles,383 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 30%,545.0,22.0,94.0,9.0,Global,Lunch,252
+calories,check,Greek yogurt with granola and fruit,283 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 31%,412.0,14.0,44.0,20.0,Global,Breakfast,5
+calories,check,Lentil soup with whole grain bread,443 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 31%,339.0,28.7,38.0,8.0,Global,Lunch,171
+calories,check,Quinoa bowl with roasted vegetables and chickpeas,335 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 31%,485.0,28.0,73.0,9.0,Global,Lunch,290
+calories,check,Tofu breakfast burrito with avocado,300 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 31%,437.0,24.0,38.0,21.0,Global,Breakfast,101
+calories,check,Vegan lentil stew,885 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 31%,1290.0,22.0,188.0,50.0,Global,Dinner,421
+calories,check,Vegetarian burrito bowl with brown rice,410 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 31%,314.0,16.0,31.0,14.0,Global,Lunch,221
+calories,check,Beef and broccoli stir-fry,436 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 32%,331.0,6.1,41.0,15.8,Global,Dinner,486
+calories,check,Lentil burger with sweet potato fries,670 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 32%,506.0,50.0,45.0,14.0,Global,Lunch,130
+calories,check,Scrambled tofu with spinach and tomato,160 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 32%,236.0,16.0,16.0,12.0,Global,Breakfast,55
+calories,check,Tofu and vegetable stir-fry with quinoa,400 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 32%,586.0,45.0,43.0,26.0,Global,Breakfast,98
+calories,check,Vegan chili,500 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 32%,735.0,28.0,140.0,7.0,Global,Dinner,326
+calories,check,Bean burrito with brown rice,250 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 33%,375.0,16.5,30.0,21.0,Global,Dinner,464
+calories,check,Black bean burger on a whole wheat bun with salad,494 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 33%,735.0,22.0,128.0,15.0,Global,Lunch,287
+calories,check,Chickpea and vegetable stew,376 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 33%,558.0,28.0,44.0,30.0,Global,Dinner,389
+calories,check,Grilled chicken salad with mixed greens and avocado,260 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 33%,390.0,42.0,24.0,14.0,Global,Lunch,191
+calories,check,Lentil and vegetable stew,316 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 33%,473.0,30.0,68.0,9.0,Global,Lunch,134
+calories,check,Protein pancakes with fruit and nuts,296 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 33%,440.0,27.0,29.0,24.0,Global,Breakfast,7
+calories,check,Protein smoothie with fruit and spinach,256 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 33%,384.0,29.0,31.0,16.0,Global,Breakfast,60
+calories,check,Roast beef with mashed potatoes and peas,451 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 33%,676.0,45.0,70.0,24.0,Global,Dinner,432
+calories,check,Smoothie with protein powder,226 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 33%,335.0,16.0,34.0,15.0,Global,Breakfast,122
+calories,check,Tofu and vegetable scramble with wholegrain toast,383 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 33%,570.0,27.0,39.0,34.0,Global,Breakfast,82
+calories,check,Tofu scramble with whole wheat toast and fruit,175 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 33%,263.0,19.0,31.0,7.0,Global,Breakfast,80
+calories,check,Chickpea curry with brown rice,440 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 34%,329.0,27.0,44.0,5.0,Global,Dinner,346
+calories,check,Scrambled eggs with whole wheat toast,370 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 34%,277.0,15.0,34.0,9.0,Global,Breakfast,48
+calories,check,Tofu and vegetable scramble,205 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 34%,310.0,11.5,40.0,11.5,Global,Breakfast,92
+calories,check,Black bean burger with whole wheat bun,190 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 35%,291.0,12.0,27.0,15.0,Global,Lunch,184
+calories,check,Chicken breast with roasted vegetables,507 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 35%,776.0,123.0,44.0,12.0,Global,Lunch,178
+calories,check,Chicken stir-fry with brown rice,510 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 35%,780.0,26.0,52.0,52.0,Global,Dinner,329
+calories,check,Salmon with Roasted Sweet Potatoes,710 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 35%,524.0,16.3,72.0,19.0,Global,Dinner,473
+calories,check,Tofu scramble with vegetables and avocado toast,277 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 35%,428.0,59.7,42.0,2.3,Global,Breakfast,89
+calories,check,Vegan chili with brown rice,496 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 35%,759.0,31.8,140.0,8.0,Global,Lunch,222
+calories,check,Wholegrain toast with avocado,285 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 35%,438.0,8.5,47.0,24.0,Global,Breakfast,11
+calories,check,Chickpea pasta with vegetable sauce,660 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 36%,1034.0,40.0,115.0,46.0,Global,Dinner,417
+calories,check,Lentil and vegetable stew with brown rice,520 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 36%,814.0,21.0,115.0,30.0,Global,Dinner,375
+calories,check,Eggs with whole grain toast,303 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 37%,484.0,13.3,47.0,27.0,Global,Breakfast,118
+calories,check,Eggs with whole-wheat toast,263 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 37%,416.0,13.0,46.0,20.0,Global,Breakfast,31
+calories,check,Lentil salad with quinoa and avocado,120 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 37%,189.0,18.0,9.0,9.0,Global,Lunch,265
+calories,check,Scrambled eggs with bacon and whole-wheat toast,560 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 37%,410.0,31.0,40.0,14.0,Global,Breakfast,34
+calories,check,Vegan lentil soup with whole wheat bread,360 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 37%,263.0,4.0,46.0,7.0,Global,Lunch,220
+calories,check,Vegetable frittata,482 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 37%,760.0,28.3,110.0,23.0,Global,Dinner,395
+calories,check,Black bean burger on whole-wheat bun with avocado,1220 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 38%,882.0,21.0,87.0,50.0,Global,Dinner,384
+calories,check,Black bean burgers with brown rice and roasted vegetables,441 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 38%,706.0,45.0,37.0,42.0,Global,Dinner,457
+calories,check,Fish with roasted vegetables and quinoa,513 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 38%,826.0,54.0,67.0,38.0,Global,Dinner,440
+calories,check,Grilled salmon with quinoa and roasted vegetables,1190 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 38%,863.0,36.0,74.0,47.0,Global,Dinner,408
+calories,check,Lentil stew with whole wheat bread,230 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 38%,368.0,37.0,37.0,8.0,Global,Lunch,245
+calories,check,Scrambled eggs with vegetables and whole-wheat toast,257 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 38%,416.0,13.4,56.0,15.4,Global,Breakfast,37
+calories,check,Turkey sandwich on whole-wheat bread with vegetables,365 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 38%,587.0,31.0,91.0,11.0,Global,Lunch,206
+calories,check,Yogurt parfait with granola and fruit,298 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 38%,478.0,19.0,24.0,34.0,Global,Breakfast,61
+calories,check,Beef stew with brown rice,773 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 39%,556.0,7.2,35.0,43.0,Global,Dinner,350
+calories,check,Chicken stir fry with brown rice and vegetables,525 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 39%,863.0,116.0,75.0,11.0,Global,Lunch,226
+calories,check,Chickpea pasta with vegetable sauce,290 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 39%,472.0,29.0,71.0,8.0,Global,Lunch,254
+calories,check,Lentil pasta with vegetables,715 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 39%,516.0,19.0,11.0,44.0,Global,Dinner,327
+calories,check,Scrambled tofu with whole-wheat toast and avocado,200 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 39%,330.0,11.0,40.0,14.0,Global,Breakfast,46
+calories,check,Tofu and chickpea scramble,289 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 39%,473.0,20.0,42.0,25.0,Global,Breakfast,8
+calories,check,Tuna salad with whole wheat bread,398 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 39%,657.0,17.2,120.0,12.0,Global,Lunch,142
+calories,check,Grilled chicken salad with quinoa,1070 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 40%,764.0,54.0,110.0,12.0,Global,Lunch,240
+calories,check,Oatmeal with berries,153 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 40%,255.0,22.0,17.0,11.0,Global,Breakfast,120
+calories,check,Turkey sandwich on whole wheat bread with vegetables,690 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 40%,492.0,57.3,41.0,11.0,Global,Lunch,140
+calories,check,Vegan lentil stew with whole wheat bread,440 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 40%,315.0,19.0,44.0,7.0,Global,Lunch,141
+calories,check,Black Bean Burgers on Whole Wheat Buns,560 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 41%,398.0,21.9,55.0,10.0,Global,Dinner,474
+calories,check,Breakfast burrito with eggs and vegetables,255 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 41%,432.0,52.0,38.0,8.0,Global,Breakfast,76
+calories,check,Greek Yogurt with Berries and Nuts,253 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 41%,179.0,17.0,25.0,1.2,Global,Breakfast,104
+calories,check,Lentil and chickpea salad with whole grain pita,390 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 41%,665.0,73.0,73.0,9.0,Global,Lunch,257
+calories,check,Lentil and veggie stir-fry with brown rice,305 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 41%,217.0,8.7,23.0,10.0,Global,Lunch,305
+calories,check,Salmon with vegetables,590 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 41%,1003.0,59.0,59.0,59.0,Global,Dinner,422
+calories,check,Steak with roasted vegetables and brown rice,639 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 41%,452.0,4.0,100.0,4.0,Global,Dinner,406
+calories,check,Black bean burger with sweet potato fries,658 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 42%,1140.0,20.0,229.0,16.0,Global,Lunch,162
+calories,check,Chicken Breast with Brown Rice and Steamed Vegetables,550 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 42%,387.0,36.0,36.0,11.0,Global,Lunch,295
+calories,check,Chicken breast with quinoa and vegetables,623 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 42%,1074.0,65.0,100.0,46.0,Global,Dinner,480
+calories,check,Quinoa salad with chicken and vegetables,459 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 42%,324.0,20.0,38.5,10.0,Global,Lunch,185
+calories,check,Turkey meatballs with spaghetti squash,340 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 42%,589.0,66.0,34.0,21.0,Global,Dinner,453
+calories,check,Beef stir-fry with brown rice,909 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 43%,1590.0,66.0,57.0,122.0,Global,Dinner,364
+calories,check,Chicken and Vegetable Wrap on Whole Wheat Tortilla,410 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 43%,287.0,29.0,18.0,11.0,Global,Lunch,297
+calories,check,Chickpea salad sandwich with whole-wheat bread,471 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 43%,330.0,28.0,32.0,10.0,Global,Lunch,160
+calories,check,Egg and spinach wrap,323 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 43%,571.0,57.74,60.8,10.8,Global,Breakfast,121
+calories,check,Lentil and vegetable soup with whole wheat bread,344 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 43%,607.0,3.7,130.0,8.0,Global,Lunch,195
+calories,check,Lentil and vegetable stew with brown rice,401 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 43%,281.0,30.0,20.0,9.0,Global,Lunch,246
+calories,check,Tofu and vegetable scramble with avocado toast,264 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 43%,460.0,30.0,22.0,28.0,Global,Breakfast,87
+calories,check,Tofu and veggie breakfast burrito,226 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 43%,396.0,20.0,70.0,4.0,Global,Breakfast,4
+calories,check,Tuna salad sandwich on whole-wheat bread with a side salad,580 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 43%,1018.0,27.0,196.0,14.0,Global,Lunch,200
+calories,check,Turkey meatballs with whole-wheat pasta,687 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 43%,1205.0,46.2,202.0,23.6,Global,Dinner,404
+calories,check,Baked salmon with veggies,290 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 44%,517.0,29.0,17.0,37.0,Global,Dinner,487
+calories,check,Lentil soup with a side of whole-wheat bread,362 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 44%,252.0,33.0,12.0,8.0,Global,Lunch,201
+calories,check,Lentil soup with whole-grain bread,340 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 44%,236.0,7.0,34.0,8.0,Global,Lunch,211
+calories,check,Lentil stew with brown rice and quinoa,195 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 44%,347.0,18.0,48.5,9.0,Global,Lunch,177
+calories,check,Oatmeal with protein powder and banana,294 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 44%,528.0,26.0,61.0,20.0,Global,Breakfast,86
+calories,check,Tofu scramble with spinach and avocado toast,481 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 44%,335.0,17.0,24.0,19.0,Global,Breakfast,30
+calories,check,Tofu scramble with veggies and whole-wheat toast,300 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 44%,532.0,27.0,34.0,32.0,Global,Breakfast,39
+calories,check,Black bean and sweet potato burrito,212 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 45%,388.0,12.0,49.0,16.0,Global,Lunch,238
+calories,check,Black bean burgers with roasted sweet potatoes and a green salad,691 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 45%,1257.0,35.0,250.0,13.0,Global,Dinner,392
+calories,check,Chicken and rice bowl with vegetables,1010 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 45%,1847.0,70.0,367.0,11.0,Global,Lunch,264
+calories,check,Chicken breast with baked potato,803 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 45%,1469.0,27.4,270.0,31.0,Global,Dinner,445
+calories,check,Eggs with Whole Wheat Toast and Avocado,340 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 45%,614.0,29.0,57.0,30.0,Global,Breakfast,108
+calories,check,Tofu scramble with whole wheat toast,290 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 45%,523.0,31.0,39.0,27.0,Global,Breakfast,73
+calories,check,Turkey chili with cornbread,496 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 45%,905.0,79.0,37.0,49.0,Global,Dinner,452
+calories,check,Breakfast burrito with beans and veggies,267 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 46%,494.0,14.0,78.0,14.0,Global,Breakfast,117
+calories,check,Lentil and quinoa salad,498 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 46%,341.0,25.0,40.0,9.0,Global,Lunch,155
+calories,check,Turkey breast sandwich with mixed greens,450 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 46%,309.0,27.1,25.5,11.0,Global,Lunch,261
+calories,check,Vegan chili with cornbread,390 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 46%,268.0,4.0,45.0,8.0,Global,Dinner,321
+calories,check,Vegan pancakes with syrup,280 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 46%,516.0,38.0,28.0,28.0,Global,Breakfast,119
+calories,check,Baked chicken with sweet potato and green beans,1040 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 47%,1952.0,104.0,249.0,60.0,Global,Dinner,447
+calories,check,Chicken Caesar salad,581 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 47%,394.0,28.0,39.0,14.0,Global,Lunch,159
+calories,check,Grilled chicken salad with mixed greens and vegetables,560 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 47%,380.0,20.0,48.0,12.0,Global,Lunch,247
+calories,check,Lentil stew with a side of whole-wheat bread,225 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 47%,428.0,12.0,77.0,8.0,Global,Lunch,203
+calories,check,Steak with baked potato and salad,420 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 47%,786.0,60.0,42.0,42.0,Global,Dinner,427
+calories,check,Tofu scramble with avocado toast,271 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 47%,507.0,25.2,43.0,26.0,Global,Breakfast,102
+calories,check,Chicken breast with broccoli and sweet potato,516 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 48%,991.0,64.0,150.0,15.0,Global,Dinner,483
+calories,check,Chickpea salad with whole-wheat bread,797 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 48%,1525.0,49.0,312.0,9.0,Global,Lunch,219
+calories,check,Tofu scramble with whole-wheat toast and avocado,183 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 48%,351.0,22.9,49.0,7.0,Global,Breakfast,70
+calories,check,Vegan chili with brown rice,666 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 48%,1290.0,30.0,216.0,34.0,Global,Dinner,351
+calories,check,Lentil and vegetable soup,80 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 49%,156.0,4.0,17.0,8.0,Global,Lunch,241
+calories,check,Tuna salad sandwich on whole-wheat bread with a side of mixed greens,520 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 49%,350.0,27.0,29.0,14.0,Global,Lunch,165
+calories,check,Vegan pasta salad with vegetables,1430 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 49%,960.0,42.0,180.0,8.0,Global,Lunch,193
+calories,check,Vegetarian pasta with marinara sauce,590 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 49%,1155.0,26.0,247.0,7.0,Global,Lunch,223
+calories,check,Tempeh stir-fry with brown rice,767 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 50%,1523.0,52.0,304.0,11.0,Global,Dinner,443
+calories,check,Vegetarian chili with a side of whole-wheat bread,310 kcal,leave out of meal plans until checked against a source,kept for now,Calories differ from macros by 50%,620.0,30.0,107.0,8.0,Global,Lunch,204
+calories,check,Salmon with roasted vegetables,2020 kcal,leave out of meal plans until checked against a source,kept for now,"Very large portion, possibly a whole recipe",1780.0,60.0,250.0,60.0,Global,Dinner,313
+calories,check,Steak with mashed potatoes and green beans,2310 kcal,leave out of meal plans until checked against a source,kept for now,"Very large portion, possibly a whole recipe",1994.0,61.0,280.0,70.0,Global,Dinner,371
+calories,check,Steak with sweet potato fries and mixed greens,2168 kcal,leave out of meal plans until checked against a source,kept for now,"Very large portion, possibly a whole recipe",2636.0,120.0,269.0,120.0,Global,Dinner,477
+calories,check,Tofu breakfast burrito,1360 kcal,leave out of meal plans until checked against a source,kept for now,"Very large portion, possibly a whole recipe",1156.0,19.0,180.0,40.0,Global,Breakfast,114
+calories,check,Tuna with quinoa and roasted vegetables,1759 kcal,leave out of meal plans until checked against a source,kept for now,"Very large portion, possibly a whole recipe",1970.0,165.0,184.5,63.6,Global,Dinner,358
+duplicate,check,Bean burrito with brown rice,387 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,174
+duplicate,check,Bean burrito with brown rice,250 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,464
+duplicate,check,Black bean burgers with sweet potato fries,2065 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,158
+duplicate,check,Black bean burgers with sweet potato fries,1021 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,335
+duplicate,check,Chicken Stir-Fry with Brown Rice,238 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,471
+duplicate,check,Chicken breast with brown rice and vegetables,270 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,129
+duplicate,check,Chicken breast with brown rice and vegetables,760 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,339
+duplicate,check,Chicken breast with roasted vegetables and quinoa,440 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,272
+duplicate,check,Chicken breast with roasted vegetables and quinoa,192 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,431
+duplicate,check,Chicken breast with sweet potato and broccoli,550 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,139
+duplicate,check,Chicken breast with sweet potato and broccoli,154 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,382
+duplicate,check,Chicken stir-fry with brown rice,567.7 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,164
+duplicate,check,Chicken stir-fry with brown rice,510 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,329
+duplicate,check,Chickpea and vegetable curry with brown rice,551 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,291
+duplicate,check,Chickpea and vegetable curry with brown rice,1080 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,370
+duplicate,check,Chickpea pasta with marinara sauce,495 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,235
+duplicate,check,Chickpea pasta with marinara sauce,760 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,423
+duplicate,check,Chickpea pasta with vegetable sauce,290 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,254
+duplicate,check,Chickpea pasta with vegetable sauce,660 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,417
+duplicate,check,Fruit salad with yogurt,232 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Breakfast,112
+duplicate,check,Fruit salad with yogurt,150 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Snack,501
+duplicate,check,Greek Yogurt with Berries and Nuts,253 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Breakfast,104
+duplicate,check,Greek Yogurt with berries and granola,466 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Breakfast,50
+duplicate,check,Greek yogurt with berries and granola,465 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Breakfast,16
+duplicate,check,Greek yogurt with berries and granola,180 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Snack,538
+duplicate,check,Greek yogurt with berries and nuts,389 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Breakfast,41
+duplicate,check,Greek yogurt with granola,308 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Breakfast,12
+duplicate,check,Greek yogurt with granola,180 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Snack,542
+duplicate,check,Grilled chicken salad with quinoa,1070 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,240
+duplicate,check,Grilled chicken salad with quinoa,514 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,426
+duplicate,check,Lentil Soup with Whole Wheat Bread,640 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,472
+duplicate,check,Lentil and Vegetable Curry with Brown Rice,544 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,296
+duplicate,check,Lentil and vegetable curry,506 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,208
+duplicate,check,Lentil and vegetable curry,326 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,315
+duplicate,check,Lentil and vegetable curry with brown rice,638 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,143
+duplicate,check,Lentil and vegetable curry with brown rice,395 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,341
+duplicate,check,Lentil and vegetable soup with whole-wheat bread,300 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,179
+duplicate,check,Lentil and vegetable soup with whole-wheat bread,14 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,372
+duplicate,check,Lentil soup with a side of whole-wheat bread,362 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,201
+duplicate,check,Lentil soup with a side of whole-wheat bread,190 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,394
+duplicate,check,Lentil soup with whole grain bread,443 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,171
+duplicate,check,Lentil soup with whole grain bread,55 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,465
+duplicate,check,Lentil soup with whole wheat bread,269 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,124
+duplicate,check,Lentil soup with whole wheat bread,950 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,373
+duplicate,check,Lentil soup with whole-grain bread,340 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,211
+duplicate,check,Lentil soup with whole-grain bread,1770 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,420
+duplicate,check,Lentil soup with whole-wheat bread,700 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,149
+duplicate,check,Lentil soup with whole-wheat bread,1160 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,345
+duplicate,check,Lentil stew with brown rice,1300 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,248
+duplicate,check,Lentil stew with brown rice,690 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,356
+duplicate,check,Lentil stew with whole wheat bread,230 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,245
+duplicate,check,Lentil stew with whole wheat bread,403 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,411
+duplicate,check,Lentil stew with whole-grain bread,225 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,212
+duplicate,check,Lentil stew with whole-grain bread,440 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,415
+duplicate,check,Lentil stew with whole-wheat bread,125 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,276
+duplicate,check,Lentil stew with whole-wheat bread,784 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,347
+duplicate,check,Oatmeal with Protein Powder and Berries,360 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Breakfast,106
+duplicate,check,Oatmeal with protein powder and berries,222 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Breakfast,35
+duplicate,check,Quinoa bowl with roasted vegetables and chickpeas,335 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,290
+duplicate,check,Quinoa bowl with roasted vegetables and chickpeas,1046 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,383
+duplicate,check,Salmon with roasted vegetables,580 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,198
+duplicate,check,Salmon with roasted vegetables,2020 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,313
+duplicate,check,Tofu and vegetable stir-fry,374 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Breakfast,13
+duplicate,check,Tofu and vegetable stir-fry,573 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,387
+duplicate,check,Tofu and vegetable stir-fry with brown rice,1245 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Breakfast,47
+duplicate,check,Tofu and vegetable stir-fry with brown rice,454 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,152
+duplicate,check,Tofu and vegetable stir-fry with brown rice,293 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,425
+duplicate,check,Tofu scramble with spinach and avocado,300 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Breakfast,20
+duplicate,check,Tofu scramble with spinach and avocado,611 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,147
+duplicate,check,Tofu stir-fry with brown rice,323 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,197
+duplicate,check,Tofu stir-fry with brown rice,1140 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,349
+duplicate,check,Trail mix,300 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Snack,492
+duplicate,check,Trail mix,180 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Snack,562
+duplicate,check,Tuna Salad Sandwich on Whole Wheat Bread,261 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,293
+duplicate,check,Tuna salad sandwich on whole wheat bread,840 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,144
+duplicate,check,Tuna salad sandwich on whole-wheat bread,318 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,186
+duplicate,check,Tuna salad sandwich on whole-wheat bread,40 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,376
+duplicate,check,Tuna salad with whole-wheat bread,570 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,281
+duplicate,check,Tuna salad with whole-wheat bread,141 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,414
+duplicate,check,Vegetable stir-fry with brown rice,480 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,167
+duplicate,check,Vegetable stir-fry with brown rice,10 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,314
+duplicate,check,Vegetarian chili with brown rice,563 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Lunch,194
+duplicate,check,Vegetarian chili with brown rice,219 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Dinner,330
+duplicate,check,Yogurt with fruit and granola,380 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Breakfast,43
+duplicate,check,Yogurt with fruit and granola,180 kcal,keep one entry,kept for now,Same name appears with very different calories,,,,,Global,Snack,557

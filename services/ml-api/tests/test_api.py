@@ -3,6 +3,7 @@ from fastapi.testclient import TestClient
 
 from app.main import app, recommender
 from app.nutrition import adjust_for_goal, bmi_category, compute_bmi, compute_bmr
+from app.recommender import Recommender
 from app.schemas import DietaryPreference, Gender, MealType, WeightGoal
 
 client = TestClient(app)
@@ -78,6 +79,34 @@ def test_diet_is_respected(diet, column):
     for _ in range(50):
         [food] = recommender.pick_food(400, MealType.lunch, diet)
         assert food["Food_name"] in allowed
+
+
+def test_foods_left_out_of_meal_plans_are_never_picked():
+    foods = recommender.foods
+    assert not foods.loc[foods["Food_name"] == "Singapore Sling", "in_meal_plans"].any()
+
+    only_excluded = foods.assign(in_meal_plans=False)
+    picker = Recommender(only_excluded, scaler=None, knn=None)
+    assert picker.pick_food(400, MealType.lunch, DietaryPreference.normal) == []
+
+
+def test_every_vegan_food_is_also_vegetarian():
+    foods = recommender.foods
+    assert foods.loc[foods["is_vegan"], "is_vegetarian"].all()
+
+
+@pytest.mark.parametrize(
+    "name, vegan, vegetarian",
+    [
+        ("Steak with roasted vegetables", False, False),
+        ("Greek yogurt with fruit", False, True),
+        ("Banana", True, True),
+        ("Capati", True, True),
+    ],
+)
+def test_corrected_diet_labels(name, vegan, vegetarian):
+    food = recommender.find_food(name)
+    assert (food["is_vegan"], food["is_vegetarian"]) == (vegan, vegetarian)
 
 
 def test_local_food_is_preferred():
