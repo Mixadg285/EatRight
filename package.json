@@ -48,5 +48,5 @@
     "typescript": "~6.0.3"
   },
   "private": true,
-  "description": "Meal recommendation app powered by a machine learning calorie model"
+  "description": "Meal planning app that matches meals to a daily calorie target"
 }

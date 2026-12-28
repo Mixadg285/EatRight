@@ -25,17 +25,17 @@ def test_health():
 
 def test_bmi_and_bmr():
     assert compute_bmi(60, 175) == pytest.approx(19.59, abs=0.01)
-    assert compute_bmr(22, Gender.male, 175, 60) == pytest.approx(1607.11, abs=0.01)
-    assert compute_bmr(22, Gender.female, 175, 60) == pytest.approx(1449.30, abs=0.01)
+    assert compute_bmr(22, Gender.male, 175, 60) == pytest.approx(1588.75)
+    assert compute_bmr(22, Gender.female, 175, 60) == pytest.approx(1422.75)
 
 
 @pytest.mark.parametrize(
     "bmi, expected",
     [
-        (18.4, (0, "Underweight")),
-        (18.5, (1, "Normal")),
-        (25, (2, "Overweight")),
-        (30, (3, "Obese")),
+        (18.4, "Underweight"),
+        (18.5, "Normal"),
+        (25, "Overweight"),
+        (30, "Obese"),
     ],
 )
 def test_bmi_category_boundaries(bmi, expected):
@@ -45,15 +45,34 @@ def test_bmi_category_boundaries(bmi, expected):
 def test_goal_adjustment_stays_in_range():
     assert adjust_for_goal(2000, WeightGoal.weight_gain) == 2500
     assert adjust_for_goal(2000, WeightGoal.weight_loss) == 1500
-    assert adjust_for_goal(900, WeightGoal.weight_loss) == 800
+    assert adjust_for_goal(1500, WeightGoal.weight_loss) == 1200
+    assert adjust_for_goal(1000, WeightGoal.maintain) == 1200
     assert adjust_for_goal(5900, WeightGoal.weight_gain) == 6000
 
 
-def test_predict_calories_is_unchanged():
-    """Guards the saved model and its feature order."""
-    body = client.post("/predict-calories", json=PROFILE).json()
-    assert body["calories"] == pytest.approx(2376.24, abs=0.01)
-    assert body["bmi_category"] == "Normal"
+@pytest.mark.parametrize(
+    "level, expected",
+    [
+        ("sedentary", 1906.5),
+        ("lightly_active", 2184.53),
+        ("moderate", 2462.56),
+        ("active", 2740.59),
+        ("very_active", 3018.63),
+    ],
+)
+def test_calories_rise_with_activity(level, expected):
+    body = client.post("/predict-calories", json={**PROFILE, "activity_level": level}).json()
+    assert body["calories"] == pytest.approx(expected, abs=0.01)
+
+
+def test_calories_do_not_depend_on_diet():
+    diets = [diet.value for diet in DietaryPreference]
+    results = [
+        client.post("/predict-calories", json={**PROFILE, "dietary_preference": diet}).json()
+        for diet in diets
+    ]
+    assert len({body["calories"] for body in results}) == 1
+    assert results[0]["bmi_category"] == "Normal"
 
 
 def test_meal_plan_has_every_meal_near_its_target():

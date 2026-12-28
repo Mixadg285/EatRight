@@ -5,13 +5,13 @@ import { COLORS, FONTS } from '@/constants/theme';
 
 export const CalorieCard = ({ calories }: { calories?: number }) => (
   <Animated.View entering={FadeInDown.duration(600).delay(150)} style={styles.card}>
-    <Text style={styles.label}>PREDICTED CALORIES</Text>
+    <Text style={styles.label}>DAILY CALORIE TARGET</Text>
     <Text style={styles.value}>
       {calories?.toFixed(0) ?? '—'}
       <Text style={styles.unit}> kcal/day</Text>
     </Text>
     <Text style={styles.description}>
-      Calculated balance optimized for target metabolic output.
+      Based on your body, activity level and weight goal.
     </Text>
   </Animated.View>
 );

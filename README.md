@@ -1,6 +1,6 @@
 # EatRight
 
-A mobile app that predicts how many calories you need each day and turns that into a 3-day meal plan, using machine learning and a catalog of 1,125 foods.
+A mobile app that works out how many calories you need each day and turns that into a 3-day meal plan from a catalog of 1,125 foods. It includes a machine learning study of whether a trained model can beat the standard calorie formula.
 
 **[Watch the demo video](https://drive.google.com/file/d/15REw8aW26HD81JsSTKEIp5awOft0sdvx/view?usp=drive_link)**
 
@@ -23,7 +23,7 @@ A mobile app that predicts how many calories you need each day and turns that in
 
 ## Features
 
-- **Calorie prediction** from age, gender, height, weight, activity level and diet, adjusted for your weight goal
+- **Daily calorie target** from age, gender, height, weight and activity level, adjusted for your weight goal
 - **3-day meal plans** with breakfast, lunch, dinner and a snack for each day
 - **Diet and taste** options: vegetarian, vegan, and a preference for local food
 - **Allergy filter** for nine common allergens, and a **halal option** that leaves out pork and alcohol
@@ -56,12 +56,23 @@ flowchart LR
 
 ## How a meal plan is made
 
-1. A **random forest** predicts daily calories from the user's profile, BMI and BMR.
-2. The weight goal adds or removes 500 kcal, and the result is kept between 800 and 6,000 kcal.
+1. The **Mifflin-St Jeor** formula estimates resting energy use, which is multiplied by a standard factor for the activity level.
+2. The weight goal adds or removes 500 kcal, and the result is kept between 1,200 and 6,000 kcal.
 3. The total is split: breakfast 22.7%, lunch 40.9%, dinner 27.3%, snack 9.1%.
 4. For each meal, the API finds foods within 15% of that target (25% if nothing is closer) that fit the diet, allergies and halal choice, then picks one at random. Closer matches are more likely, so plans vary but stay on target.
 
 A separate endpoint, `/recommend-meals`, uses **k-nearest neighbours** to find foods similar to a given one. The app does not use it yet.
+
+## Why a formula and not the model
+
+The first version predicted calories with a random forest trained on 1,018 people. [The evaluation notebook](services/ml-api/notebooks/calorie_model.ipynb) tests it on 680 people it had not seen:
+
+| Method | Average error |
+|---|---|
+| Random forest | 340 kcal |
+| Mifflin-St Jeor × activity | 374 kcal |
+
+The model wins narrowly on that dataset, but the dataset's targets are inconsistent: people with identical details differ by 238 kcal on average. The model is also far from the formula for small, older and heavy people. The formula is easier to check and behaves sensibly for everyone the app accepts, so the app uses it.
 
 ## Run it locally
 
@@ -141,7 +152,7 @@ services/
 
 ## Known limitations
 
-- The calorie model is off by about 340 kcal on average on unseen data, only slightly better than a standard formula (374 kcal). [The evaluation notebook](services/ml-api/notebooks/calorie_model.ipynb) explains why, and lists three model inputs that the API still prepares differently from training.
+- Calorie targets are estimates for healthy adults. They do not account for pregnancy, illness or body composition.
 - The original training code is lost, and the training data is not included because its licence is not confirmed.
 - The similar-foods model knows only the first 650 foods in the catalog. Meal plans use 950 of the 1,125: the rest are drinks, sauces or foods whose calories clearly contradict their macros.
 - Diet labels were corrected by dish name, not by recipe, so they are not a guarantee.

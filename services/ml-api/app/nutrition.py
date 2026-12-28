@@ -1,10 +1,8 @@
-"""Body metrics and the daily calorie prediction."""
+"""Body metrics and the daily calorie estimate."""
 
-import pandas as pd
+from .schemas import ActivityLevel, CaloriesRequest, Gender, WeightGoal
 
-from .schemas import ActivityLevel, CaloriesRequest, DietaryPreference, Gender, WeightGoal
-
-# (upper BMI limit, label). The position is also the value the model was trained on.
+# (upper BMI limit, label)
 BMI_CATEGORIES = [
     (18.5, "Underweight"),
     (25, "Normal"),
@@ -12,15 +10,22 @@ BMI_CATEGORIES = [
     (float("inf"), "Obese"),
 ]
 
-ACTIVITY_CODES = {level: code for code, level in enumerate(ActivityLevel)}
-DIET_CODES = {diet: code for code, diet in enumerate(DietaryPreference)}
+# Standard multipliers from resting to total daily energy use.
+ACTIVITY_MULTIPLIERS = {
+    ActivityLevel.sedentary: 1.2,
+    ActivityLevel.lightly_active: 1.375,
+    ActivityLevel.moderate: 1.55,
+    ActivityLevel.active: 1.725,
+    ActivityLevel.very_active: 1.9,
+}
 
 GOAL_ADJUSTMENT_KCAL = {
     WeightGoal.weight_gain: 500,
     WeightGoal.weight_loss: -500,
     WeightGoal.maintain: 0,
 }
-MIN_DAILY_KCAL = 800.0
+# Lower intakes are generally advised only under medical supervision.
+MIN_DAILY_KCAL = 1200.0
 MAX_DAILY_KCAL = 6000.0
 
 
@@ -29,41 +34,27 @@ def compute_bmi(weight_kg: float, height_cm: float) -> float:
     return weight_kg / (height_m * height_m)
 
 
-def bmi_category(bmi: float) -> tuple[int, str]:
-    """Return the category's model code and its label."""
-    for code, (limit, label) in enumerate(BMI_CATEGORIES):
+def bmi_category(bmi: float) -> str:
+    for limit, label in BMI_CATEGORIES:
         if bmi < limit:
-            return code, label
+            return label
     raise ValueError(f"Invalid BMI: {bmi}")
 
 
 def compute_bmr(age: int, gender: Gender, height_cm: float, weight_kg: float) -> float:
-    """Basal metabolic rate, using the revised Harris-Benedict equation."""
-    if gender == Gender.male:
-        return 88.362 + 13.397 * weight_kg + 4.799 * height_cm - 5.677 * age
-    return 447.593 + 9.247 * weight_kg + 3.098 * height_cm - 4.330 * age
+    """Basal metabolic rate, using the Mifflin-St Jeor equation."""
+    offset = 5 if gender == Gender.male else -161
+    return 10 * weight_kg + 6.25 * height_cm - 5 * age + offset
 
 
-def predict_daily_calories(model, person: CaloriesRequest) -> float:
-    bmi = compute_bmi(person.weight_kg, person.height_cm)
-    features = pd.DataFrame(
-        [
-            {
-                "Age": person.age,
-                "Gender": int(person.gender == Gender.male),
-                "Height": person.height_cm,
-                "Weight": person.weight_kg,
-                "Activity Level": ACTIVITY_CODES[person.activity_level],
-                "Dietary Preference": DIET_CODES[person.dietary_preference],
-                "BMI": bmi,
-                "BMI Category": bmi_category(bmi)[0],
-                "BMR": compute_bmr(
-                    person.age, person.gender, person.height_cm, person.weight_kg
-                ),
-            }
-        ]
-    )
-    return float(model.predict(features)[0])
+def estimate_daily_calories(person: CaloriesRequest) -> float:
+    """Calories that keep the person's weight stable.
+
+    A formula replaced the original random forest here. notebooks/calorie_model.ipynb
+    compares the two.
+    """
+    bmr = compute_bmr(person.age, person.gender, person.height_cm, person.weight_kg)
+    return bmr * ACTIVITY_MULTIPLIERS[person.activity_level]
 
 
 def adjust_for_goal(calories: float, goal: WeightGoal) -> float:

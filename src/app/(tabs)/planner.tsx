@@ -70,7 +70,7 @@ export default function PlannerScreen() {
       <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
         <Animated.View entering={FadeInDown.duration(600)} style={styles.header}>
           <Text style={styles.title}>Daily Diet Scope</Text>
-          <Text style={styles.subtitle}>Predictive ML Recommendation Engine</Text>
+          <Text style={styles.subtitle}>Meals matched to your calorie target</Text>
         </Animated.View>
 
         {renderContent()}
