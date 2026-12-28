@@ -141,7 +141,8 @@ services/
 
 ## Known limitations
 
-- The model training code and evaluation results are not in this repository, so no accuracy is claimed.
+- The calorie model is off by about 340 kcal on average on unseen data, only slightly better than a standard formula (374 kcal). [The evaluation notebook](services/ml-api/notebooks/calorie_model.ipynb) explains why, and lists three model inputs that the API still prepares differently from training.
+- The original training code is lost, and the training data is not included because its licence is not confirmed.
 - The similar-foods model knows only the first 650 foods in the catalog. Meal plans use 950 of the 1,125: the rest are drinks, sauces or foods whose calories clearly contradict their macros.
 - Diet labels were corrected by dish name, not by recipe, so they are not a guarantee.
 - Allergen and pork/alcohol tags are also based on dish names. They lean towards caution, but hidden ingredients and cross-contamination are not covered. The halal option does not know how meat was slaughtered.

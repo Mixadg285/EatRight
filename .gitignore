@@ -51,3 +51,6 @@ app-example
 __pycache__/
 .venv/
 .pytest_cache/
+
+# Calorie model training data: third-party, licence not confirmed
+services/ml-api/dataset/Food_and_Nutrition.csv
