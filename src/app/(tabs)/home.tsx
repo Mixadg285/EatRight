@@ -1,18 +1,17 @@
 import { router } from 'expo-router';
 import { useEffect, useRef } from 'react';
 import {
-  ActivityIndicator,
   KeyboardAvoidingView,
   Platform,
   ScrollView,
   StyleSheet,
-  Text,
   View,
 } from 'react-native';
 
 import { ProfileForm } from '@/components/home/ProfileForm';
 import { ErrorMessage } from '@/components/ui/ErrorMessage';
-import { COLORS, FONTS } from '@/constants/theme';
+import { LoadingMessage } from '@/components/ui/LoadingMessage';
+import { COLORS } from '@/constants/theme';
 import { useProfile } from '@/contexts/ProfileContext';
 
 export default function HomeScreen() {
@@ -31,10 +30,7 @@ export default function HomeScreen() {
     return (
       <View style={styles.centered}>
         {status === 'loading' ? (
-          <>
-            <ActivityIndicator size="large" color={COLORS.emerald} />
-            <Text style={styles.loadingText}>Loading your profile...</Text>
-          </>
+          <LoadingMessage message="Loading your profile..." />
         ) : (
           <ErrorMessage message="We could not load your profile." onRetry={reload} />
         )}
@@ -69,11 +65,6 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     padding: 24,
     backgroundColor: COLORS.bg,
-  },
-  loadingText: {
-    marginTop: 12,
-    color: COLORS.textMuted,
-    fontFamily: FONTS.medium,
   },
   content: {
     padding: 24,

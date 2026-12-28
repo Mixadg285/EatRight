@@ -1,0 +1,40 @@
+# Hosts both APIs on Render. In the Render dashboard: New > Blueprint.
+# Values marked "sync: false" are asked for there, and never stored in this file.
+services:
+  - type: web
+    name: eatright-ml-api
+    runtime: python
+    plan: free
+    region: singapore
+    rootDir: services/ml-api
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5
+      - key: CLERK_PUBLISHABLE_KEY
+        sync: false
+
+  - type: web
+    name: eatright-profile-api
+    runtime: node
+    plan: free
+    region: singapore
+    rootDir: services/profile-api
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: CLERK_PUBLISHABLE_KEY
+        sync: false
+      - key: CLERK_SECRET_KEY
+        sync: false

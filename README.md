@@ -42,7 +42,8 @@ flowchart LR
 
     App -->|sign in| Clerk
     App -->|"profile + session token"| Profile
-    App -->|"body metrics"| ML
+    App -->|"body metrics + session token"| ML
+    ML -->|verify token| Clerk
     Profile -->|verify token| Clerk
     Profile --> DB
 ```
@@ -87,6 +88,7 @@ cd services/ml-api
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+cp .env.example .env             # then fill in the value
 uvicorn app.main:app --host 0.0.0.0 --port 8000
 ```
 
@@ -113,6 +115,16 @@ npx expo start
 
 `.env.example` explains which API address to use for a simulator, an emulator or a physical phone.
 
+## Host the APIs
+
+[`render.yaml`](render.yaml) describes both APIs for [Render](https://render.com)'s free plan.
+
+1. In Render, choose **New > Blueprint**, connect this repository, and enter the values it asks for.
+2. When both services are live, open `/health` on each address. It should show `{"status":"ok"}`.
+3. Put the two `https://` addresses in the mobile app's `.env` and restart Expo with `npx expo start -c`.
+
+Later pushes to `main` deploy by themselves once CI passes. Free services sleep after 15 minutes without traffic, so the first request can take about a minute.
+
 ## API
 
 | Method | Path | Purpose |
@@ -123,7 +135,7 @@ npx expo start
 | `GET` | `:5000/api/user-profile/me` | The signed-in user's profile |
 | `PUT` | `:5000/api/user-profile/me` | Create or update that profile |
 
-The profile endpoints need a Clerk session token. The user is always taken from that token, so nobody can read or change another person's profile.
+Every endpoint above needs a Clerk session token, and each user can make 60 requests a minute to each API. The user is always taken from that token, so nobody can read or change another person's profile.
 
 ## Tests
 
@@ -158,7 +170,7 @@ services/
 - Diet labels were corrected by dish name, not by recipe, so they are not a guarantee.
 - Allergen and pork/alcohol tags are also based on dish names. They lean towards caution, but hidden ingredients and cross-contamination are not covered. The halal option does not know how meat was slaughtered.
 - `/recommend-meals` does not apply the allergy and halal filters.
-- The ML API has no authentication or rate limiting. Add both before hosting it publicly.
+- Rate limits are counted in memory, so they apply per running server and reset when it restarts.
 - The Terms of Service and Privacy Policy on the sign-in screen are placeholders.
 
 > EatRight is a portfolio project, not medical advice. Talk to a professional before changing your diet.

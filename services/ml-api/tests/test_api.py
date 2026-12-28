@@ -9,6 +9,11 @@ from app.schemas import Allergen, DietaryPreference, Gender, MealType, WeightGoa
 
 client = TestClient(app)
 
+
+@pytest.fixture(autouse=True)
+def signed_in(make_token):
+    client.headers["Authorization"] = f"Bearer {make_token()}"
+
 PROFILE = {
     "age": 22,
     "gender": "male",

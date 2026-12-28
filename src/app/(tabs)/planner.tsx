@@ -1,6 +1,5 @@
 import { FontAwesome } from '@expo/vector-icons';
 import {
-  ActivityIndicator,
   Platform,
   Pressable,
   ScrollView,
@@ -15,6 +14,7 @@ import { CalorieCard } from '@/components/planner/CalorieCard';
 import { DayCarousel } from '@/components/planner/DayCarousel';
 import { FoodSafetyNote } from '@/components/ui/FoodSafetyNote';
 import { ErrorMessage } from '@/components/ui/ErrorMessage';
+import { LoadingMessage } from '@/components/ui/LoadingMessage';
 import { COLORS, FONTS } from '@/constants/theme';
 import { useProfile } from '@/contexts/ProfileContext';
 import { useMealPlanGenerator } from '@/hooks/useMealPlanGenerator';
@@ -33,8 +33,7 @@ export default function PlannerScreen() {
     if (status === 'loading' || isGenerating) {
       return (
         <View style={styles.loading}>
-          <ActivityIndicator size="large" color={COLORS.emerald} />
-          <Text style={styles.loadingText}>Synthesizing personalized targets...</Text>
+          <LoadingMessage message="Building your meal plan..." />
         </View>
       );
     }
@@ -123,14 +122,6 @@ const styles = StyleSheet.create({
   },
   loading: {
     paddingVertical: 60,
-    alignItems: 'center',
-    justifyContent: 'center',
-    gap: 12,
-  },
-  loadingText: {
-    fontFamily: FONTS.medium,
-    fontSize: 14,
-    color: COLORS.textMuted,
   },
   emptyCard: {
     backgroundColor: COLORS.card,

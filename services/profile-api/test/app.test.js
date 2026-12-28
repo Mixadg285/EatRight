@@ -136,6 +136,15 @@ test('an email used by another profile returns 409', async () => {
   assert.equal((await put('alice', VALID_PROFILE)).status, 409);
 });
 
+test('each user has their own rate limit', async () => {
+  const headers = { Authorization: 'Bearer busy', 'X-Forwarded-For': '203.0.113.1' };
+  for (let i = 0; i < 60; i += 1) {
+    assert.equal((await fetch(url, { headers })).status, 200);
+  }
+  assert.equal((await fetch(url, { headers })).status, 429);
+  assert.equal((await get('calm')).status, 200);
+});
+
 test('server errors do not leak details', async (t) => {
   t.mock.method(console, 'error', () => {});
   failWith = new Error('secret database detail');

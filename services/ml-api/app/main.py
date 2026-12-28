@@ -1,8 +1,9 @@
 """EatRight ML API: calorie targets and meal recommendations."""
 
-from fastapi import FastAPI, HTTPException
+from fastapi import Depends, FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
+from .auth import require_user
 from .catalog import load_food_catalog, load_model
 from .nutrition import (
     adjust_for_goal,
@@ -41,7 +42,7 @@ def health_check() -> dict:
     return {"status": "ok"}
 
 
-@app.post("/predict-calories")
+@app.post("/predict-calories", dependencies=[Depends(require_user)])
 def predict_calories(request: CaloriesRequest) -> PredictionResponse:
     """Estimate daily calories, along with BMI and BMR."""
     bmi = compute_bmi(request.weight_kg, request.height_cm)
@@ -56,7 +57,7 @@ def predict_calories(request: CaloriesRequest) -> PredictionResponse:
     )
 
 
-@app.post("/predict_and_recommend")
+@app.post("/predict_and_recommend", dependencies=[Depends(require_user)])
 def predict_and_recommend(user: UserProfile) -> MealPlanResponse:
     """Work out a daily calorie target and build a one-day meal plan for it."""
     calories = adjust_for_goal(estimate_daily_calories(user), user.weight_goal)
@@ -72,7 +73,7 @@ def predict_and_recommend(user: UserProfile) -> MealPlanResponse:
     )
 
 
-@app.post("/recommend-meals")
+@app.post("/recommend-meals", dependencies=[Depends(require_user)])
 def recommend_meals(request: MealRecommendationRequest) -> dict:
     """Find foods similar to a catalog food, or to a set of macros."""
     if request.food_name:

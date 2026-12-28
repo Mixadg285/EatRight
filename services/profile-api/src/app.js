@@ -1,9 +1,11 @@
 const cors = require('cors');
 const express = require('express');
+const { rateLimit } = require('express-rate-limit');
 
 const { validateProfile } = require('./validateProfile');
 
 const UNIQUE_VIOLATION = '23505';
+const REQUESTS_PER_MINUTE = 60;
 
 /** Builds the Express app. Dependencies are passed in so tests can fake them. */
 function createApp({ authMiddleware, getUserId, getUserEmail, profileStore }) {
@@ -22,8 +24,18 @@ function createApp({ authMiddleware, getUserId, getUserEmail, profileStore }) {
     next();
   };
 
+  // Counted per user: behind a host's proxy, the caller's IP address is not reliable.
+  const limitPerUser = rateLimit({
+    windowMs: 60_000,
+    limit: REQUESTS_PER_MINUTE,
+    standardHeaders: true,
+    legacyHeaders: false,
+    keyGenerator: (req) => req.userId,
+    message: { error: 'Too many requests. Try again in a minute.' },
+  });
+
   const router = express.Router();
-  router.use(authMiddleware, requireUser, express.json());
+  router.use(authMiddleware, requireUser, limitPerUser, express.json());
 
   router.get('/me', async (req, res) => {
     const profile = await profileStore.findByClerkId(req.userId);

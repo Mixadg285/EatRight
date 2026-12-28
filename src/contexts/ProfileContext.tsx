@@ -2,6 +2,7 @@ import { useAuth } from '@clerk/expo';
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
 
 import * as profileApi from '@/services/profileApi';
+import { wakeServers } from '@/services/wakeServers';
 import type { UserProfile } from '@/types/profile';
 
 type ProfileContextType = {
@@ -43,6 +44,8 @@ export const ProfileProvider = ({ children }: { children: React.ReactNode }) => 
     await profileApi.saveProfile(nextProfile);
     setProfile(nextProfile);
   }, []);
+
+  useEffect(wakeServers, []);
 
   useEffect(() => {
     if (userId) load();

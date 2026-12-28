@@ -1,13 +1,14 @@
 import type { DayPlan } from '@/types/mealPlan';
 import type { UserProfile } from '@/types/profile';
 
+import { authHeader } from './auth';
 import { ML_API_URL } from './config';
 import { requestJson } from './http';
 
-const fetchDayPlan = (profile: UserProfile) =>
+const fetchDayPlan = async (profile: UserProfile) =>
   requestJson<DayPlan>(`${ML_API_URL}/predict_and_recommend`, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers: { 'Content-Type': 'application/json', ...(await authHeader()) },
     body: JSON.stringify(profile),
   });
 

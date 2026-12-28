@@ -9,11 +9,12 @@
   },
   "description": "Stores EatRight user profiles in Supabase, authenticated with Clerk",
   "dependencies": {
+    "@clerk/express": "^2.1.112",
     "@supabase/supabase-js": "^2.108.2",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
-    "@clerk/express": "^2.1.112"
+    "express-rate-limit": "^8.7.6"
   },
   "private": true,
   "engines": {
